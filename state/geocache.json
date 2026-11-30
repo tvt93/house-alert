@@ -1865,6 +1865,11 @@
    "level": "address",
    "lon": 3.2634364632889223
   },
+  "budastraat 23|8500|kortrijk": {
+   "lat": 50.830298514062264,
+   "level": "address",
+   "lon": 3.2633009195042613
+  },
   "buissestraat 13|9690|kluisbergen": {
    "lat": 50.76729420595774,
    "level": "address",
@@ -3111,6 +3116,11 @@
    "level": "address",
    "lon": 3.727759994131755
   },
+  "dudzeelse steenweg 97|8000|brugge": {
+   "lat": 51.227933692709534,
+   "level": "address",
+   "lon": 3.2275796355293673
+  },
   "duinenstraat 116|2990|wuustwezel": {
    "lat": 51.386951457202635,
    "level": "address",
@@ -3326,6 +3336,11 @@
   },
   "el portet 1|03724|moraira": {
    "level": "none"
+  },
+  "elf-julistraat 22|8870|kachtem": {
+   "lat": 50.935978479040536,
+   "level": "address",
+   "lon": 3.1855160994188143
   },
   "elfde julistraat 148|8530|harelbeke": {
    "lat": 50.8452147,
@@ -4850,6 +4865,11 @@
    "level": "address",
    "lon": 3.7065570353857047
   },
+  "haverstraat 40|8400|oostende": {
+   "lat": 51.219371912646835,
+   "level": "address",
+   "lon": 2.9148859289957385
+  },
   "hazel 22||lede": {
    "lat": 50.958873036483325,
    "level": "address",
@@ -5081,6 +5101,11 @@
    "lat": 50.987508419183456,
    "level": "address",
    "lon": 3.852647687230309
+  },
+  "hellestraat 13|9190|stekene": {
+   "lat": 51.224668317573794,
+   "level": "address",
+   "lon": 4.034813925180367
   },
   "hellestraat 43|9800|astene": {
    "lat": 50.991093779990926,
@@ -6379,6 +6404,11 @@
    "lat": 51.35071342567868,
    "level": "address",
    "lon": 4.3271762350747105
+  },
+  "kapelstraat 26|9910|ursel": {
+   "lat": 51.128467435203184,
+   "level": "address",
+   "lon": 3.483414572720306
   },
   "kapelstraat 33|8870|izegem": {
    "lat": 50.92461544699792,
@@ -13650,6 +13680,51 @@
    "level": "address",
    "lon": 3.580590316671958
   },
+  "spoorwegstraat 14|9900|eeklo": {
+   "lat": 51.177444311544825,
+   "level": "address",
+   "lon": 3.580500893930306
+  },
+  "spoorwegstraat 16|9900|eeklo": {
+   "lat": 51.17747298224542,
+   "level": "address",
+   "lon": 3.580459795938545
+  },
+  "spoorwegstraat 18|9900|eeklo": {
+   "lat": 51.17750212044868,
+   "level": "address",
+   "lon": 3.580421407153693
+  },
+  "spoorwegstraat 20|9900|eeklo": {
+   "lat": 51.17753966638782,
+   "level": "address",
+   "lon": 3.5803767270814704
+  },
+  "spoorwegstraat 22|9900|eeklo": {
+   "lat": 51.177572294883376,
+   "level": "address",
+   "lon": 3.580322548401328
+  },
+  "spoorwegstraat 24|9900|eeklo": {
+   "lat": 51.17745774114327,
+   "level": "street",
+   "lon": 3.5808973704501486
+  },
+  "spoorwegstraat 26|9900|eeklo": {
+   "lat": 51.17717989166886,
+   "level": "address",
+   "lon": 3.5807627681268634
+  },
+  "spoorwegstraat 28|9900|eeklo": {
+   "lat": 51.17715669593601,
+   "level": "address",
+   "lon": 3.580802629266139
+  },
+  "spoorwegstraat 30|9900|eeklo": {
+   "lat": 51.17745774114327,
+   "level": "street",
+   "lon": 3.5808973704501486
+  },
   "spoorwegstraat 31|8400|oostende": {
    "lat": 51.222687070233945,
    "level": "address",
@@ -16044,6 +16119,11 @@
    "lat": 50.934547860729865,
    "level": "address",
    "lon": 4.0476541470381875
+  },
+  "zeedijk 118|8620|nieuwpoort": {
+   "lat": 51.14491266796345,
+   "level": "address",
+   "lon": 2.7068694172710788
   },
   "zeedijk 153|8400|oostende": {
    "lat": 51.21843756254312,

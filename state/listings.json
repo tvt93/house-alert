@@ -2,6 +2,106 @@
  "version": 1,
  "listings": [
   {
+   "url": "https://www.vastgoedglorieux.be/nl/component/properties/?view=detail&id=277",
+   "source": "Vastgoed Glorieux",
+   "title": "Appartement te koop te KORTRIJK (8500)",
+   "city": "Kortrijk",
+   "postal_code": "8500",
+   "street": "",
+   "price": 144500,
+   "property_type": "commercial",
+   "bedrooms": 2,
+   "living_area_m2": null,
+   "plot_area_m2": null,
+   "epc_kwh": 200,
+   "image_url": "https://cdn.omnicasapictures.com/data.public/1536-20200910091748/0/006/E2639318372039546537_277AL.jpg?639318353081890000",
+   "description": "APPARTEMENT IN KORTRIJK – GEZELLIG EN FUNCTIONEEL WONEN\n\nDit charmante appartement van 68 m² bevindt zich in het hartje van Kortrijk en biedt een perfecte combinatie van comfort en praktische indeling. Met twee ruime slaapkamers en één badkamer is dit de ideale plek voor starters, jonge gezinnen of iedereen die op zoek is naar een compact maar volledig uitgerust thuis.\n\nDe woonruimte beschikt over een fraaie woonkamer met een open karakter die optimaal gebruik maakt van het beschikbare oppervlak. De wanden zijn voorzien van aantrekkelijke verfwerken die kleur en persoonlijkheid uitstralen. Grote ramen zorgen voor een lichte en aangename sfeer en bieden uitzicht op de levendige omgeving van Kortrijk.\n\nDe keuken is voorzien van moderne, compacte inbouwkasten in een strak design met witte lakafwerking. Deze praktische indeling biedt alle nodige ruimte en voorzieningen voor het dagelijks koken en eten. De open verbinding met de woonkamer creëert een aangename, geïntegreerde leefruimte.\n\nDe twee slaapkamers zijn goed proportioneel en bieden voldoende ruimte voor meubels en persoonlijke inrichting. Met natuurlijk licht en een aangename sfeer vormen zij ideale plekken voor rust en ontspanning.\n\nDit appartement is een geweldige investering voor wie op zoek is naar een onderhoudsvriendelijke woning op een centrale locatie in Kortrijk, waar alles binnen handbereik is. Dichtbij winkels, horeca, openbaar vervoer en alle voorzieningen die het stadsleven te bieden heeft.",
+   "matched_keywords": [],
+   "first_seen": "2026-12-03",
+   "lat": 50.828,
+   "lon": 3.2649,
+   "geo": "postcode",
+   "status": "available",
+   "checked": "2026-12-03",
+   "mailed": true,
+   "id": "c118e95df112b00d"
+  },
+  {
+   "url": "https://opt-immo.be/nl-be/detail/kopen-dak-appartement-appartement-gent/7722004",
+   "source": "Optimmo",
+   "title": "Dak appartement te koop - Holdaal 24, 9000 Gent",
+   "city": "Gent",
+   "postal_code": "9000",
+   "street": "Holdaal 24",
+   "price": 415000,
+   "property_type": "apartment",
+   "bedrooms": 1,
+   "living_area_m2": 63,
+   "plot_area_m2": null,
+   "epc_kwh": null,
+   "image_url": "https://skarabeewebp.cdn.360.zabun.be/filestore/061098025148009194226157094010101030191240253022",
+   "description": "Op een topligging in Gent, op slechts 3 minuten wandelen van het station, bevindt zich dit recent en smaakvol gerenoveerde éénslaapkamerappartement op de vijfde verdieping.Het appartement geniet van een zonnige oriëntatie en beschikt naast de kwalita",
+   "matched_keywords": [],
+   "first_seen": "2026-12-03",
+   "lat": 51.04228,
+   "lon": 3.71752,
+   "geo": "address",
+   "status": "available",
+   "checked": "2026-12-03",
+   "mailed": true,
+   "id": "a96872be7843e027"
+  },
+  {
+   "url": "https://carloeggermont.be/pand/exclusief-casco-appartement-met-indrukwekkend-volume-en-ruime-terrassen-nabij-de-kouter/",
+   "source": "Carlo Eggermont",
+   "title": "Exclusief casco-appartement met indrukwekkend volume en ruime terrassen nabij de Kouter | Carlo Eggermont",
+   "city": "Gent",
+   "postal_code": "9000",
+   "street": "Gouvernementstraat 26",
+   "price": 985000,
+   "property_type": "apartment",
+   "bedrooms": 3,
+   "living_area_m2": 224,
+   "plot_area_m2": 263,
+   "epc_kwh": 260,
+   "image_url": "https://carloeggermont.be/wp-content/uploads/3746001708000148500-a36289de7eced7a11023b244901c2fd5dc293304d35e245fdc3812697e28991c.jpg",
+   "description": "Exclusief casco-appartement met indrukwekkend volume en ruime terrassen nabij de Kouter",
+   "matched_keywords": [],
+   "first_seen": "2026-12-03",
+   "lat": 51.05125798558099,
+   "lon": 3.72652193158917,
+   "geo": "address",
+   "status": "available",
+   "checked": "2026-12-03",
+   "mailed": true,
+   "id": "11227bbe14acac28"
+  },
+  {
+   "url": "https://www.immobeguin.be/te-koop/9570-sint-maria-lierde/woningen/landelijk-wonen-met-4-slk-grote-tuin-en-uitzicht-70556",
+   "source": "Immo Beguin",
+   "title": "Landelijk wonen met 4 SLK, grote tuin en uitzicht!!!",
+   "city": "Sint-Maria-Lierde",
+   "postal_code": "9570",
+   "street": "Kardinaalshoek 29",
+   "price": 325000,
+   "property_type": "house",
+   "bedrooms": 4,
+   "living_area_m2": 202,
+   "plot_area_m2": 202,
+   "epc_kwh": 316,
+   "image_url": "https://cdn.omnicasapictures.com/data.public/2043-20260609174123/0/682/E1639219817815495957_70556AXL.jpg?639318353901100000",
+   "description": "Ruime gezinswoning met 4 slaapkamers, grote tuin en open uitzicht in Lierde  Bent u op zoek naar een rustig gelegen woning te koop in Lierde met veel…",
+   "matched_keywords": [],
+   "first_seen": "2026-12-03",
+   "lat": 50.81194,
+   "lon": 3.814172,
+   "geo": "address",
+   "status": "available",
+   "checked": "2026-12-03",
+   "mailed": true,
+   "id": "005f1d93a4b342fc"
+  },
+  {
    "url": "https://aclea-vastgoed.be/properties/9900-eeklo-617/",
    "source": "Aclea Vastgoed",
    "title": "Residentie Kerkzicht - nieuwbouwappartementen in centrum Eeklo",
@@ -23,7 +123,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "fcf517ac31c22536"
   },
   {
@@ -73,7 +173,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "f49442c7a6696556"
   },
   {
@@ -98,7 +198,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "f49277c31af3e505"
   },
   {
@@ -123,7 +223,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "f44909284131c595"
   },
   {
@@ -173,7 +273,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "f021851fa48f38b3"
   },
   {
@@ -198,7 +298,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "e6bd82558b32dd48"
   },
   {
@@ -248,7 +348,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "e5407cc543324bb2"
   },
   {
@@ -273,7 +373,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "e4e0394528f4e262"
   },
   {
@@ -298,7 +398,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "e2069b6b9c6d0ab5"
   },
   {
@@ -323,7 +423,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "de4dbebf44d4512c"
   },
   {
@@ -348,7 +448,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "db01c2a4830718a9"
   },
   {
@@ -373,7 +473,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "d82a374d8eb747ae"
   },
   {
@@ -400,7 +500,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "d660410c993b807a"
   },
   {
@@ -425,7 +525,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "d32c5e90a3616109"
   },
   {
@@ -450,7 +550,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "d0ea145f290ba2dc"
   },
   {
@@ -500,7 +600,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "ce2c7e8e179fb124"
   },
   {
@@ -550,7 +650,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "c858a396db0d6af2"
   },
   {
@@ -625,7 +725,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "c0bdf3d7dd14a3ea"
   },
   {
@@ -675,7 +775,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "bd7cd98e7d0fe8af"
   },
   {
@@ -700,7 +800,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "bd2e46c26ce978c4"
   },
   {
@@ -750,7 +850,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "ba9015d7b4317393"
   },
   {
@@ -775,7 +875,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "b397d0eb268615ba"
   },
   {
@@ -800,7 +900,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "b27a5e3bdd72108f"
   },
   {
@@ -875,7 +975,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "ac43c97df01f1061"
   },
   {
@@ -900,7 +1000,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "a59a680e491ba0df"
   },
   {
@@ -925,7 +1025,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "a3f95ffbf90b2e6c"
   },
   {
@@ -950,7 +1050,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "a3ae9f1816074795"
   },
   {
@@ -1000,7 +1100,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "a15d4768dfdf53d9"
   },
   {
@@ -1025,7 +1125,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "a0b5c4568b589a16"
   },
   {
@@ -1050,7 +1150,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "9b17d9b9ba61da47"
   },
   {
@@ -1100,7 +1200,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "990714cdbc409f39"
   },
   {
@@ -1150,33 +1250,8 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "8ff07897065038e1"
-  },
-  {
-   "url": "https://kleyo.be/te-koop/9090-Melle/energiezuinige-open-bebouwing-met-4-slaapkamers-te-koop-in-melle/c8bf6bde-4407-45cf-8990-6a4fd4178130",
-   "source": "Kleyo",
-   "title": "Energiezuinige open bebouwing met 4 slaapkamers te koop in Melle",
-   "city": "Melle",
-   "postal_code": "9090",
-   "street": "Kalverhagestraat 60",
-   "price": 565000,
-   "property_type": "house",
-   "bedrooms": 4,
-   "living_area_m2": 197,
-   "plot_area_m2": null,
-   "epc_kwh": 141,
-   "image_url": "https://listing-images.kleyo.be/live/_1200x630_crop_center-center_82_none/image-32-85dzgn.jpg?mtime=1795440833",
-   "description": "Modern wonen Ben je op zoek naar een energiezuinige open bebouwing te koop in Melle? Deze uitstekend onderhouden woning biedt met een bewoonbare…",
-   "matched_keywords": [],
-   "first_seen": "2026-12-02",
-   "lat": 50.9888729528998,
-   "lon": 3.799430868464439,
-   "geo": "address",
-   "status": "available",
-   "checked": "2026-12-02",
-   "mailed": false,
-   "id": "8eee52e35450d9c7"
   },
   {
    "url": "https://www.smarthouses.be/te-koop/8791-beveren-leie/huis/energiezuinige-gezinswoning-met-4-slpks-garage-en-tuin-7968011",
@@ -1200,7 +1275,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "8edc3ee0a271bdf2"
   },
   {
@@ -1225,7 +1300,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "8ea4c59847437476"
   },
   {
@@ -1250,7 +1325,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "8c28cd7036922dbe"
   },
   {
@@ -1275,7 +1350,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "889661407ff3ffb7"
   },
   {
@@ -1300,7 +1375,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "88426e19804d3dde"
   },
   {
@@ -1350,7 +1425,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "84e68109f597f8d1"
   },
   {
@@ -1400,7 +1475,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "804fb1d6e88dace5"
   },
   {
@@ -1475,7 +1550,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "7b36b17ba87aa606"
   },
   {
@@ -1500,7 +1575,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "78a7f683ece278a0"
   },
   {
@@ -1525,7 +1600,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "770438aafbda2746"
   },
   {
@@ -1550,7 +1625,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "7594062c18f4ccf7"
   },
   {
@@ -1625,7 +1700,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "6900cf665a92c597"
   },
   {
@@ -1675,7 +1750,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "63c5cf0d156e30dd"
   },
   {
@@ -1725,7 +1800,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "63478f9582560688"
   },
   {
@@ -1775,7 +1850,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "5e4db24e511117df"
   },
   {
@@ -1800,7 +1875,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "5d89470a3dd73ed4"
   },
   {
@@ -1900,7 +1975,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "57bab49baf08380b"
   },
   {
@@ -1950,7 +2025,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "5738c55ec65936f0"
   },
   {
@@ -1975,7 +2050,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "54c110c8dbcf76c7"
   },
   {
@@ -2000,7 +2075,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "54ac97c93ea85d6f"
   },
   {
@@ -2050,7 +2125,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "515a0f52ed9e5143"
   },
   {
@@ -2075,7 +2150,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "50e473dcaabd8c85"
   },
   {
@@ -2100,7 +2175,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "4d2f0af2a85f7327"
   },
   {
@@ -2125,7 +2200,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "4ad2ef35e0d85de4"
   },
   {
@@ -2175,7 +2250,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "449ab080c83637fa"
   },
   {
@@ -2225,7 +2300,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "3fb52f254e5b5f9e"
   },
   {
@@ -2275,7 +2350,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "3638c5f14b817980"
   },
   {
@@ -2325,7 +2400,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "32ab2a771270f3fd"
   },
   {
@@ -2352,7 +2427,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "2f2938791ef55b15"
   },
   {
@@ -2379,7 +2454,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "2deed48f5db6a072"
   },
   {
@@ -2454,7 +2529,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "2b2debe8a12b3ce8"
   },
   {
@@ -2479,7 +2554,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "2acf6ac90e7b26e1"
   },
   {
@@ -2504,7 +2579,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "2a842979064cbdc3"
   },
   {
@@ -2554,7 +2629,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "284196b5db381125"
   },
   {
@@ -2579,7 +2654,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "270d9260aa9b9fe3"
   },
   {
@@ -2629,7 +2704,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "23408ef3f82e36f4"
   },
   {
@@ -2654,7 +2729,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "1bdf1d1b5ad9b297"
   },
   {
@@ -2729,7 +2804,7 @@
    "geo": "address",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "0c26457a3debdefe"
   },
   {
@@ -2754,7 +2829,7 @@
    "geo": "postcode",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "050b0920a5c48023"
   },
   {
@@ -2804,7 +2879,7 @@
    "geo": "street",
    "status": "available",
    "checked": "2026-12-02",
-   "mailed": false,
+   "mailed": true,
    "id": "00071709592914db"
   },
   {
@@ -2906,31 +2981,6 @@
    "checked": "2026-12-01",
    "mailed": true,
    "id": "e49f56f9a143bf69"
-  },
-  {
-   "url": "https://www.smarthouses.be/te-koop/8870-emelgem/huis/instapklare-woning-met-3-slaapkamers-en-aangelegde-tuin-7965274",
-   "source": "Smart Houses",
-   "title": "Instapklare woning met 3 slaapkamers en aangelegde tuin",
-   "city": "Emelgem",
-   "postal_code": "8870",
-   "street": "Vinkenlaan 10",
-   "price": 399000,
-   "property_type": "house",
-   "bedrooms": 3,
-   "living_area_m2": 152,
-   "plot_area_m2": 152,
-   "epc_kwh": 75,
-   "image_url": "https://www.smarthouses.be/uploads/images/_1200x630_crop_center-center_82_none/cbfc13d2c355405396eef9117a2ebf12.jpg?v=1796112668",
-   "description": "Deze uitstekend onderhouden woning combineert ruimte, comfort en een verzorgde afwerking. Dankzij de praktische indeling en de volledig aangelegde tuin is…",
-   "matched_keywords": [],
-   "first_seen": "2026-12-01",
-   "lat": 50.92658551248281,
-   "lon": 3.2377346662285023,
-   "geo": "address",
-   "status": "available",
-   "checked": "2026-12-01",
-   "mailed": true,
-   "id": "d548bec993474b23"
   },
   {
    "url": "https://entree.be/pand/wijmenstraat-21-9030-mariakerke/322127",
@@ -4837,31 +4887,6 @@
    "id": "7649b9890a1a754e"
   },
   {
-   "url": "https://www.huizinge.be/te-koop/deze-eigendom-kreeg-2023-een-volledige-metamorfose",
-   "source": "Huizinge Vastgoed",
-   "title": "Deze eigendom kreeg in 2023 een volledige metamorfose!",
-   "city": "Kortrijk",
-   "postal_code": "8510",
-   "street": "",
-   "price": 875000,
-   "property_type": "unknown",
-   "bedrooms": 4,
-   "living_area_m2": 219,
-   "plot_area_m2": 219,
-   "epc_kwh": 220,
-   "image_url": "https://www.huizinge.be/sites/default/files/styles/responsive_190_100_300w/public/omnicasa/1a61aba2e0482b6ba150d323c0926a4e-9631.jpg.webp?h=3ec75680&itok=Gijsaw0w",
-   "description": "",
-   "matched_keywords": [],
-   "first_seen": "2026-11-30",
-   "lat": 50.8068,
-   "lon": 3.2334,
-   "geo": "postcode",
-   "status": "available",
-   "checked": "2026-11-30",
-   "mailed": true,
-   "id": "6e368d05463bdc54"
-  },
-  {
    "url": "https://www.immobeguin.be/te-koop/7911-frasnes-lez-anvaing/kmo-industrieel/ontdek-parc-des-collines-de-omgeving-op-maat-van-uw-ambities-68899",
    "source": "Immo Beguin",
    "title": "Ontdek Parc des Collines: dé omgeving op maat van uw ambities",
@@ -5210,31 +5235,6 @@
    "checked": "2026-11-30",
    "mailed": true,
    "id": "441a9c8032874c6d"
-  },
-  {
-   "url": "https://www.huizinge.be/te-koop/bijzondere-eigendom-die-zn-gelijke-niet-kent",
-   "source": "Huizinge Vastgoed",
-   "title": "Bijzondere eigendom die z'n gelijke niet kent...",
-   "city": "",
-   "postal_code": "",
-   "street": "",
-   "price": 1675000,
-   "property_type": "unknown",
-   "bedrooms": 5,
-   "living_area_m2": 480,
-   "plot_area_m2": 480,
-   "epc_kwh": 198,
-   "image_url": "https://www.huizinge.be/sites/default/files/styles/responsive_190_100_300w/public/omnicasa/61e13a6b0de2f898fd3e5c9d68b42f44-7302.jpg.webp?h=11cf1c9f&itok=7zHNS6gM",
-   "description": "",
-   "matched_keywords": [],
-   "first_seen": "2026-11-30",
-   "lat": null,
-   "lon": null,
-   "geo": "",
-   "status": "available",
-   "checked": "2026-11-30",
-   "mailed": true,
-   "id": "432c9ee88b7295ef"
   },
   {
    "url": "https://www.immobeguin.be/te-koop/7911-frasnes-lez-anvaing/kmo-industrieel/ontdek-parc-des-collines-de-omgeving-op-maat-van-uw-ambities-68905",
@@ -8866,34 +8866,9 @@
    "lon": 4.39831167035643,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f84a95ab3c96b327"
-  },
-  {
-   "url": "https://www.smarthouses.be/te-koop/8870-emelgem/huis/instapklare-woning-met-3-slaapkamers-en-aangelegde-tuin-7960625",
-   "source": "Smart Houses",
-   "title": "Instapklare woning met 3 slaapkamers en aangelegde tuin",
-   "city": "Emelgem",
-   "postal_code": "8870",
-   "street": "Vinkenlaan 10",
-   "price": 399000,
-   "property_type": "house",
-   "bedrooms": 3,
-   "living_area_m2": 152,
-   "plot_area_m2": 152,
-   "epc_kwh": 75,
-   "image_url": "https://www.smarthouses.be/uploads/images/_1200x630_crop_center-center_82_none/cbfc13d2c355405396eef9117a2ebf12_2026-11-26-092954_ohww.jpg?v=1795685523",
-   "description": "Deze uitstekend onderhouden woning combineert ruimte, comfort en een verzorgde afwerking. Dankzij de praktische indeling en de volledig aangelegde tuin is…",
-   "matched_keywords": [],
-   "first_seen": "2026-11-26",
-   "lat": 50.92658551248281,
-   "lon": 3.2377346662285023,
-   "geo": "address",
-   "status": "available",
-   "checked": "2026-11-26",
-   "mailed": true,
-   "id": "f6deef8056b254a6"
   },
   {
    "url": "https://vanweldenvastgoed.be/nl/aanbod/4523970/appartement-te-koop-in-9000-gent",
@@ -8916,7 +8891,7 @@
    "lon": 3.7331291,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f679af80af1812c8"
   },
@@ -8941,7 +8916,7 @@
    "lon": 3.5107,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f2f03bd01daecf6a"
   },
@@ -8966,7 +8941,7 @@
    "lon": 3.8717025832345926,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e777b702b5accd33"
   },
@@ -8990,8 +8965,8 @@
    "lat": 50.80939,
    "lon": 3.341009,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-26",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e70f9b78e524004b"
   },
@@ -9016,9 +8991,34 @@
    "lon": 3.2955543888679717,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e19f595a8fe8835c"
+  },
+  {
+   "url": "https://www.smarthouses.be/te-koop/8870-emelgem/huis/instapklare-woning-met-3-slaapkamers-en-aangelegde-tuin-7965274",
+   "source": "Smart Houses",
+   "title": "Instapklare woning met 3 slaapkamers en aangelegde tuin",
+   "city": "Emelgem",
+   "postal_code": "8870",
+   "street": "Vinkenlaan 10",
+   "price": 399000,
+   "property_type": "house",
+   "bedrooms": 3,
+   "living_area_m2": 152,
+   "plot_area_m2": 152,
+   "epc_kwh": 75,
+   "image_url": "https://www.smarthouses.be/uploads/images/_1200x630_crop_center-center_82_none/cbfc13d2c355405396eef9117a2ebf12.jpg?v=1796112668",
+   "description": "Deze uitstekend onderhouden woning combineert ruimte, comfort en een verzorgde afwerking. Dankzij de praktische indeling en de volledig aangelegde tuin is…",
+   "matched_keywords": [],
+   "first_seen": "2026-11-26",
+   "lat": 50.92658551248281,
+   "lon": 3.2377346662285023,
+   "geo": "address",
+   "status": "available",
+   "checked": "2026-12-01",
+   "mailed": true,
+   "id": "d548bec993474b23"
   },
   {
    "url": "https://www.vlaemynck.be/te-koop/nieuwpoort/appartement/11234559/villa-op-hoogte-uitzonderlijk-ruim-wonen-met-zicht-op-de",
@@ -9041,7 +9041,7 @@
    "lon": 2.7392526473897183,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cb129e963cc85082"
   },
@@ -9066,7 +9066,7 @@
    "lon": 3.109264986393923,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c219044550adefe6"
   },
@@ -9091,7 +9091,7 @@
    "lon": 4.467986197519608,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ba1acc30e2ac0352"
   },
@@ -9116,7 +9116,7 @@
    "lon": 3.73246,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b51f01547b026bf1"
   },
@@ -9143,7 +9143,7 @@
    "lon": 4.118344196155958,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b42c9a53bd5fb5a5"
   },
@@ -9168,7 +9168,7 @@
    "lon": 3.5341239394876967,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b13f62c50a3164f6"
   },
@@ -9193,7 +9193,7 @@
    "lon": 3.1222,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b03298d1750b6290"
   },
@@ -9218,7 +9218,7 @@
    "lon": 3.4221672,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "aeb25ec950a77358"
   },
@@ -9243,7 +9243,7 @@
    "lon": 3.32489828573455,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a6e86c21dbbd3d57"
   },
@@ -9268,7 +9268,7 @@
    "lon": 3.2792807,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a2c7ab54d61d704e"
   },
@@ -9293,7 +9293,7 @@
    "lon": 3.75249,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9efd6019565992d8"
   },
@@ -9318,7 +9318,7 @@
    "lon": 3.2986552,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "939e7a4f9748eb9c"
   },
@@ -9343,7 +9343,7 @@
    "lon": 3.2897065,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "93553d87587162e9"
   },
@@ -9368,9 +9368,34 @@
    "lon": 3.7688762000000224,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "911078981e65dc30"
+  },
+  {
+   "url": "https://kleyo.be/te-koop/9090-Melle/energiezuinige-open-bebouwing-met-4-slaapkamers-te-koop-in-melle/c8bf6bde-4407-45cf-8990-6a4fd4178130",
+   "source": "Kleyo",
+   "title": "Energiezuinige open bebouwing met 4 slaapkamers te koop in Melle",
+   "city": "Melle",
+   "postal_code": "9090",
+   "street": "Kalverhagestraat 60",
+   "price": 565000,
+   "property_type": "house",
+   "bedrooms": 4,
+   "living_area_m2": 197,
+   "plot_area_m2": null,
+   "epc_kwh": 141,
+   "image_url": "https://listing-images.kleyo.be/live/_1200x630_crop_center-center_82_none/image-32-85dzgn.jpg?mtime=1795440833",
+   "description": "Modern wonen Ben je op zoek naar een energiezuinige open bebouwing te koop in Melle? Deze uitstekend onderhouden woning biedt met een bewoonbare…",
+   "matched_keywords": [],
+   "first_seen": "2026-11-26",
+   "lat": 50.9888729528998,
+   "lon": 3.799430868464439,
+   "geo": "address",
+   "status": "available",
+   "checked": "2026-12-02",
+   "mailed": true,
+   "id": "8eee52e35450d9c7"
   },
   {
    "url": "https://www.found-baker.com/nl/nieuwbouw/eed",
@@ -9393,7 +9418,7 @@
    "lon": 3.717374549946885,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "8b8be79835c25bf2"
   },
@@ -9418,7 +9443,7 @@
    "lon": 3.74267,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "8b1445b6b7469c29"
   },
@@ -9443,7 +9468,7 @@
    "lon": 3.121722,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "81d87a46aa6b6dc9"
   },
@@ -9468,7 +9493,7 @@
    "lon": 3.1226,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "80cdf233281f7cb1"
   },
@@ -9493,7 +9518,7 @@
    "lon": 3.2649,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "7d8eea55081ca689"
   },
@@ -9518,7 +9543,7 @@
    "lon": 3.35597,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "767cdb9d57903ebb"
   },
@@ -9543,7 +9568,7 @@
    "lon": 3.729741005092076,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "72b9fed47d3cc5a8"
   },
@@ -9568,34 +9593,9 @@
    "lon": 3.8135733467550104,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "6f81ac103b620dcb"
-  },
-  {
-   "url": "https://carloeggermont.be/pand/ruim-en-lichtrijk-dakappartement-met-drie-slaapkamers-en-royaal-zonneterras-in-de-dynamische-omgeving-van-de-nieuwe-voorhaven/",
-   "source": "Carlo Eggermont",
-   "title": "Ruim en lichtrijk dakappartement met drie slaapkamers en royaal zonneterras in de dynamische omgeving van de Nieuwe Voorhaven. | Carlo Eggermont",
-   "city": "Gent",
-   "postal_code": "9000",
-   "street": "Londenstraat 1",
-   "price": 595000,
-   "property_type": "apartment",
-   "bedrooms": 3,
-   "living_area_m2": null,
-   "plot_area_m2": 240,
-   "epc_kwh": 81,
-   "image_url": "https://carloeggermont.be/wp-content/uploads/3746001708000147998-9f7cc13d40be43cee12d47b333679b77faaa202c5d82b5271f9f61f8638d6bd3.jpg",
-   "description": "Ruim en lichtrijk dakappartement met drie slaapkamers en royaal zonneterras in de dynamische omgeving van de Nieuwe Voorhaven.",
-   "matched_keywords": [],
-   "first_seen": "2026-11-26",
-   "lat": 51.07359171698211,
-   "lon": 3.729741005092076,
-   "geo": "address",
-   "status": "available",
-   "checked": "2026-11-26",
-   "mailed": true,
-   "id": "6998095d9bf81682"
   },
   {
    "url": "https://www.immobeguin.be/te-koop/8800-roeselare/commercieel/centraal-gelegen-handelspand-in-hartje-roeselare-82448",
@@ -9618,7 +9618,7 @@
    "lon": 3.1261,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "65c828a615058e19"
   },
@@ -9643,34 +9643,9 @@
    "lon": 3.4122,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "62378a3202121681"
-  },
-  {
-   "url": "https://kleyo.be/te-koop/9090-Merelbeke-Melle/energiezuinige-open-bebouwing-met-4-slaapkamers-te-koop-in-melle/c8bf6bde-4407-45cf-8990-6a4fd4178130",
-   "source": "Kleyo",
-   "title": "Energiezuinige open bebouwing met 4 slaapkamers te koop in Melle",
-   "city": "Merelbeke-Melle",
-   "postal_code": "9090",
-   "street": "Kalverhagestraat 60",
-   "price": 565000,
-   "property_type": "house",
-   "bedrooms": 4,
-   "living_area_m2": 197,
-   "plot_area_m2": null,
-   "epc_kwh": 141,
-   "image_url": "https://listing-images.kleyo.be/live/_1200x630_crop_center-center_82_none/image-20-jiq6tb.jpg?mtime=1795440806",
-   "description": "Modern wonen Ben je op zoek naar een energiezuinige open bebouwing te koop in Melle? Deze uitstekend onderhouden woning biedt met een bewoonbare…",
-   "matched_keywords": [],
-   "first_seen": "2026-11-26",
-   "lat": 50.9888729528998,
-   "lon": 3.799430868464439,
-   "geo": "address",
-   "status": "available",
-   "checked": "2026-11-26",
-   "mailed": true,
-   "id": "5f2f9dd75b21de81"
   },
   {
    "url": "https://www.landbergh.be/te-koop/handelspand-in-deinze-4523137",
@@ -9693,7 +9668,7 @@
    "lon": 3.5302256497175257,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "532d956e44dd0a4d"
   },
@@ -9718,7 +9693,7 @@
    "lon": 3.2941655,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "51296dcf745c1992"
   },
@@ -9743,7 +9718,7 @@
    "lon": 3.349465,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "4feba2c751e64927"
   },
@@ -9768,7 +9743,7 @@
    "lon": 3.88512302187411,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "491d2f0dbbd1cbd1"
   },
@@ -9793,7 +9768,7 @@
    "lon": 3.7208934785994923,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "463f10ff6202095c"
   },
@@ -9818,7 +9793,7 @@
    "lon": 3.2897065,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "43e170d3a4b19ab2"
   },
@@ -9843,7 +9818,7 @@
    "lon": 4.13845,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3a854f4583650b33"
   },
@@ -9868,7 +9843,7 @@
    "lon": 2.6469504,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "35e41eedbe8ef048"
   },
@@ -9893,7 +9868,7 @@
    "lon": 3.542855512206159,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "317d9494c53c7156"
   },
@@ -9918,7 +9893,7 @@
    "lon": 3.577546005670896,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "2843f3d2aa1f919b"
   },
@@ -9943,7 +9918,7 @@
    "lon": 3.708619,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "209db4eb21adccb3"
   },
@@ -9968,7 +9943,7 @@
    "lon": 3.6460186,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "1e45ada78ddfc6c0"
   },
@@ -9993,7 +9968,7 @@
    "lon": 3.35597,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "1dd0c68daf70c6f6"
   },
@@ -10018,7 +9993,7 @@
    "lon": 3.2254612,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "1bb51bec946a3180"
   },
@@ -10043,7 +10018,7 @@
    "lon": 2.8887084005236843,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "1b4ce162198cd354"
   },
@@ -10068,7 +10043,7 @@
    "lon": 3.33524,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "1a33bb4d6f06390c"
   },
@@ -10093,7 +10068,7 @@
    "lon": 3.73265,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "19d4d95ded85d60b"
   },
@@ -10118,7 +10093,7 @@
    "lon": 5.11209,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "17ccc53d84649115"
   },
@@ -10143,7 +10118,7 @@
    "lon": 3.7286748,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "0cd65a090709103a"
   },
@@ -10168,7 +10143,7 @@
    "lon": 3.610867131462568,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "0a5558ec1e4528e1"
   },
@@ -10193,7 +10168,7 @@
    "lon": 2.715106963637213,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "06747f260e2cb78d"
   },
@@ -10218,7 +10193,7 @@
    "lon": 3.215571773861169,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "04b0215821c23cfd"
   },
@@ -18931,7 +18906,7 @@
    "lon": 5.490910656752392,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f549388a7474cced"
   },
@@ -18955,8 +18930,8 @@
    "lat": null,
    "lon": null,
    "geo": "",
-   "status": "available",
-   "checked": "2026-11-26",
+   "status": "sold",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "efe35c3febc039b1"
   },
@@ -18981,7 +18956,7 @@
    "lon": 3.62139,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e9399c50b5b30e10"
   },
@@ -19006,7 +18981,7 @@
    "lon": 2.9174554,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e87bb3e8d7df44f2"
   },
@@ -19031,7 +19006,7 @@
    "lon": 3.146761472709121,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e3dbaadfd79e89e2"
   },
@@ -19056,7 +19031,7 @@
    "lon": 3.711261,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dff0c77b79fe0db3"
   },
@@ -19081,7 +19056,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d98ff2bd7d095861"
   },
@@ -19105,8 +19080,8 @@
    "lat": 51.05436,
    "lon": 3.70133,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-26",
+   "status": "option",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d43876c482c65694"
   },
@@ -19131,7 +19106,7 @@
    "lon": 3.571040511948948,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d246fd039b5e10fd"
   },
@@ -19156,7 +19131,7 @@
    "lon": 3.17635,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cc0227486be04e70"
   },
@@ -19181,7 +19156,7 @@
    "lon": 3.529926202854661,
    "geo": "street",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cb471ff2dab1372e"
   },
@@ -19206,7 +19181,7 @@
    "lon": 3.74023,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ca5d451e78b84334"
   },
@@ -19231,7 +19206,7 @@
    "lon": 4.752692131512309,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-26",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c94648d1681a5bbf"
   },
@@ -36280,8 +36255,8 @@
    "lat": 50.82060545360901,
    "lon": 3.1764361386414617,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-26",
+   "status": "option",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "5906fd59ada0a80c"
   },
@@ -73502,31 +73477,6 @@
    "id": "8f058dff74e07a73"
   },
   {
-   "url": "https://www.dewaele.com/nl/te-koop/8000-brugge/appartement/te-vernieuwen-appartement-te-koop-90m2-glv-90m2-1-d8000-a2238-235102",
-   "source": "Dewaele",
-   "title": "Appartement te koop in Brugge",
-   "city": "Brugge",
-   "postal_code": "8000",
-   "street": "Gulden-Vlieslaan 1",
-   "price": 235000,
-   "property_type": "apartment",
-   "bedrooms": 1,
-   "living_area_m2": 180,
-   "plot_area_m2": null,
-   "epc_kwh": null,
-   "image_url": "https://s3.eu-central-1.amazonaws.com/iam-property-pictures-02/dc36908b-2c71-485d-80ac-169870219032.jpg",
-   "description": "1 slaapkamer • 180.0 m² • Contacteer Dewaele voor meer info.",
-   "matched_keywords": [],
-   "first_seen": "2026-10-31",
-   "lat": 51.2096228,
-   "lon": 3.2146154,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "8f057edae677fff9"
-  },
-  {
    "url": "https://www.dewaele.com/nl/te-koop/9920-lievegem/bedrijfsvastgoed/unieke-opbrengsteigendom-op-toplocatie-in-zomergem-d9900-25055-229568",
    "source": "Dewaele",
    "title": "Handelspand met woonst te koop in Lievegem",
@@ -73550,31 +73500,6 @@
    "checked": "2026-11-27",
    "mailed": true,
    "id": "8d5f927d87c93bbe"
-  },
-  {
-   "url": "https://www.dewaele.com/nl/te-koop/8000-brugge/bedrijfsvastgoed/polyvalent-handelspand-180-m2-te-koop-t8000-q2529-233630",
-   "source": "Dewaele",
-   "title": "Kantoor te koop in Brugge",
-   "city": "Brugge",
-   "postal_code": "8000",
-   "street": "Gulden-Vlieslaan 1",
-   "price": 235000,
-   "property_type": "commercial",
-   "bedrooms": null,
-   "living_area_m2": 180,
-   "plot_area_m2": 180,
-   "epc_kwh": null,
-   "image_url": "https://s3.eu-central-1.amazonaws.com/iam-property-pictures-02/b888e8d2-da47-499b-acde-1d691056184e/thumbnail3304665.jpg",
-   "description": "180.0 m² handelsopp. • 0 m² perceelopp. • Contacteer Dewaele voor meer info.",
-   "matched_keywords": [],
-   "first_seen": "2026-10-31",
-   "lat": 51.2096228,
-   "lon": 3.2146154,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "8ca268ba646981f0"
   },
   {
    "url": "https://www.dewaele.com/nl/te-koop/8434-westende/appartement/instapklare-studio-geschikt-voor-5-personen-te-koop-te-westende-d8430-25097-224493",
@@ -74200,31 +74125,6 @@
    "checked": "2026-11-27",
    "mailed": true,
    "id": "4da2a1cfac8eb2a9"
-  },
-  {
-   "url": "https://www.dewaele.com/nl/te-koop/8520-kuurne/grond/grond-voor-een-open-bebouwing-te-koop-in-kuurne-d8500-26227-231983",
-   "source": "Dewaele",
-   "title": "Grond te koop in Kuurne",
-   "city": "Kuurne",
-   "postal_code": "8520",
-   "street": "Haantjesstraat 19",
-   "price": 340000,
-   "property_type": "land",
-   "bedrooms": null,
-   "living_area_m2": null,
-   "plot_area_m2": 1217,
-   "epc_kwh": null,
-   "image_url": "https://s3.eu-central-1.amazonaws.com/iam-property-pictures-02/a4f3d4bb-e0d4-4df2-8ac2-efd7197a7baf/thumbnail3389917.jpg",
-   "description": "0 slaapkamers • 0 m² • Contacteer Dewaele voor meer info.",
-   "matched_keywords": [],
-   "first_seen": "2026-10-31",
-   "lat": 50.8729424,
-   "lon": 3.2661838,
-   "geo": "address",
-   "status": "sold",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "4d2e10687299511b"
   },
   {
    "url": "https://www.immodavinci.be/residentieel/detail/7891885/te-koop-woning-casco-halfopen-nieuwbouwwoning-te-koop-in-mariakerke",
@@ -75252,31 +75152,6 @@
    "checked": "2026-11-29",
    "mailed": true,
    "id": "fda4debbbcf56c88"
-  },
-  {
-   "url": "https://www.immobeguin.be/te-koop/7700-moeskroen/woningen/degelijke-hob-75441",
-   "source": "Immo Beguin",
-   "title": "Degelijke HOB",
-   "city": "Moeskroen",
-   "postal_code": "7700",
-   "street": "",
-   "price": 289000,
-   "property_type": "house",
-   "bedrooms": 4,
-   "living_area_m2": 154,
-   "plot_area_m2": 875,
-   "epc_kwh": 306,
-   "image_url": "https://cdn.omnicasapictures.com/data.public/2043-20260609174123/0/822/E3639281761368180723_75441AXL.jpg?639281952841690000",
-   "description": "Ontdek deze ruime woning type HOB, ideaal gelegen in een rustige straat in het centrum van Mouscron, vlak bij het park, winkels, scholen en het openbaar…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-30",
-   "lat": 50.7395,
-   "lon": 3.236,
-   "geo": "postcode",
-   "status": "sold",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "fd52467ea44e15e9"
   },
   {
    "url": "https://www.dewaele.com/nl/te-koop/8630-houtem/huis/halfopen-woning-op-858m2-te-koop-te-houtem-veurne-d8630-25047-218982",
@@ -110091,33 +109966,6 @@
    "id": "c65cffe977ee1482"
   },
   {
-   "url": "https://huizinge.be/te-koop/grondig-te-renoveren-woning-met-sublieme-verzichten",
-   "source": "Huizinge Vastgoed",
-   "title": "Grondig te renoveren woning met sublieme verzichten!",
-   "city": "",
-   "postal_code": "",
-   "street": "",
-   "price": 235000,
-   "property_type": "house",
-   "bedrooms": 2,
-   "living_area_m2": 100,
-   "plot_area_m2": 630,
-   "epc_kwh": null,
-   "image_url": "",
-   "description": "",
-   "matched_keywords": [
-    "te renoveren"
-   ],
-   "first_seen": "2026-10-28",
-   "lat": null,
-   "lon": null,
-   "geo": "",
-   "status": "sold",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "c64850d2935abf82"
-  },
-  {
    "url": "https://www.immobeguin.be/te-koop/7322-pommeroeul/woningen/prachtig-kasteel-met-koetshuis-op-meer-dan-87-hectare-69114",
    "source": "Immo Beguin",
    "title": "Prachtig kasteel met koetshuis op meer dan 8,7 hectare!",
@@ -111653,31 +111501,6 @@
    "id": "ac7fe254b74f37d4"
   },
   {
-   "url": "https://www.immobeguin.be/te-koop/7711-dottenijs/appartement/perfect-gelegen-recent-appartement-2023-in-hartje-dottenijs-68503",
-   "source": "Immo Beguin",
-   "title": "Perfect gelegen recent appartement (2023) in hartje Dottenijs",
-   "city": "Dottenijs",
-   "postal_code": "7711",
-   "street": "Rue Pastorale 25",
-   "price": 279000,
-   "property_type": "apartment",
-   "bedrooms": 2,
-   "living_area_m2": 99,
-   "plot_area_m2": null,
-   "epc_kwh": 53,
-   "image_url": "https://cdn.omnicasapictures.com/data.public/2043-20260609174123/0/234/E1639194769964912223_68503AXL.jpg?639261799878140000",
-   "description": "Perfect gelegen nabij alle voorzieningen, in het hart van het gegeerde dorp Dottenijs, bestaat dit mooie recente appartement (2023), voorzien van alle…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-28",
-   "lat": 50.7284855,
-   "lon": 3.3035504,
-   "geo": "address",
-   "status": "sold",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "ac7e8f6c5b9a5908"
-  },
-  {
    "url": "https://www.makelaarshuys.be/detail/kopen-woning-gent/7273256",
    "source": "Makelaarshuys",
    "title": "Woning te koop - Brugsesteenweg 654, 9000 Gent",
@@ -113033,31 +112856,6 @@
    "checked": "2026-11-28",
    "mailed": true,
    "id": "97ade27da44510f0"
-  },
-  {
-   "url": "https://www.bordes.be/panden/4352631-blauwpoorte-kasteeltoren-2",
-   "source": "Bordes Vastgoed",
-   "title": "Nieuwbouw  te koop in Izegem",
-   "city": "Izegem",
-   "postal_code": "8870",
-   "street": "",
-   "price": 396000,
-   "property_type": "unknown",
-   "bedrooms": 2,
-   "living_area_m2": 98,
-   "plot_area_m2": null,
-   "epc_kwh": null,
-   "image_url": "https://www.bordes.be/assets/uploads/properties/4352631-3746003562000173095-FOTO-by-Charmer-04.jpg",
-   "description": "Tijdens de 𝗡𝗶𝗲𝘂𝘄𝗯𝗼𝘂𝘄𝘇𝗼𝗻𝗱𝗮𝗴 𝗼𝗽 𝟮𝟱 𝗼𝗸𝘁𝗼𝗯𝗲𝗿 nemen we je mee naar grote hoogte in Blauwpoorte. Kom langs tussen 10-15u zonder afspraak en laat je verrassen!…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-28",
-   "lat": 50.9334,
-   "lon": 3.1942,
-   "geo": "postcode",
-   "status": "sold",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "97766596281d11e0"
   },
   {
    "url": "https://www.axellenaerts.be/nl/kopen/25048-drie-unieke-bouwgronden-met-weids-zicht-in-celles",
@@ -114827,31 +114625,6 @@
    "checked": "2026-12-02",
    "mailed": true,
    "id": "7630fade3d3953a3"
-  },
-  {
-   "url": "https://www.smarthouses.be/te-koop/2990-wuustwezel/grond/bouwgrond-in-woonzone-met-bosrijk-karakter-7858927",
-   "source": "Smart Houses",
-   "title": "Bouwgrond in woonzone met bosrijk karakter",
-   "city": "Wuustwezel",
-   "postal_code": "2990",
-   "street": "Duinenstraat 116",
-   "price": 199000,
-   "property_type": "land",
-   "bedrooms": null,
-   "living_area_m2": null,
-   "plot_area_m2": 2564,
-   "epc_kwh": null,
-   "image_url": "https://www.smarthouses.be/uploads/images/_1200x630_crop_center-center_82_none/b6867280297a42f6b51dee56e99b7e79_2026-09-07-170632_rjfo.jpg?v=1788800868",
-   "description": "Op een oorspronkelijk perceel van 2564 m², in een rustige en groene woonomgeving, bevindt zich een af te breken chalet met garage. De constructies zijn af…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-28",
-   "lat": 51.386951457202635,
-   "lon": 4.544389226824812,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "75f2636d7e140287"
   },
   {
    "url": "https://www.smarthouses.be/te-koop/9170-de-klinge/huis/halfopen-woning-met-3-slaapkamers-garage-en-veel-potentieel-7889458",
@@ -118940,31 +118713,6 @@
    "id": "3ab86c8fe01c0429"
   },
   {
-   "url": "https://www.real-immo.be/nl/te-koop/pontstraat-52-8580-avelgem-4498616-vk628",
-   "source": "Realimmo",
-   "title": "Eigendom als opslagruimte of bouwgrond",
-   "city": "Avelgem",
-   "postal_code": "8580",
-   "street": "Pontstraat 52",
-   "price": 75000,
-   "property_type": "land",
-   "bedrooms": null,
-   "living_area_m2": null,
-   "plot_area_m2": 274,
-   "epc_kwh": null,
-   "image_url": "https://www.real-immo.be/uploads/zabun/_1200x630_crop_center-center_82_none/3746002420000031152.jpg?v=1793178526",
-   "description": "Deze interessant gelegen eigendom bevindt zich in de Pontstraat in Avelgem, op korte afstand van het centrum en alle dagelijkse voorzieningen zoals…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-28",
-   "lat": 50.7702967,
-   "lon": 3.4383871,
-   "geo": "street",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "3aac14a0b9295e1a"
-  },
-  {
    "url": "https://www.vlaemynck.be/te-koop/tielt-8700/appartement/11112633/appartement-in-t-park-de-linde-tielt",
    "source": "Vlaemynck",
    "title": "Appartement in 't Park - De Linde, Tielt | Vlaemynck",
@@ -122112,31 +121860,6 @@
    "id": "0e0be68052f1f942"
   },
   {
-   "url": "https://www.smarthouses.be/te-koop/2050-antwerpen/appartement/recent-1-slaapkamerappartement-met-terras-en-staanplaats-7894825",
-   "source": "Smart Houses",
-   "title": "Recent 1-slaapkamerappartement met terras en staanplaats",
-   "city": "Antwerpen",
-   "postal_code": "2050",
-   "street": "Emile Dancolaan 14",
-   "price": 279000,
-   "property_type": "apartment",
-   "bedrooms": 1,
-   "living_area_m2": 58,
-   "plot_area_m2": 64,
-   "epc_kwh": 75,
-   "image_url": "https://www.smarthouses.be/uploads/images/_1200x630_crop_center-center_82_none/6204c052f13349758261719ba1b71ff8_2026-10-06-121143_rclf.jpg?v=1791288815",
-   "description": "Recent en instapklaar éénslaapkamerappartement, rustig gelegen in de Regatta-wijk op Linkeroever. Dankzij de vlotte verbinding naar de autosnelweg en de…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-28",
-   "lat": 51.21953693707782,
-   "lon": 4.366113165077064,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "0d4f69a4f0141881"
-  },
-  {
    "url": "https://www.vlaemynck.be/te-koop/lombardsijde/woning/11112612/energiezuinige-gezinswoning-met-4-slaapkamers-en-zuidgerichte",
    "source": "Vlaemynck",
    "title": "Energiezuinige gezinswoning met 4 slaapkamers en zuidgerichte tuin | Vlaemynck",
@@ -122644,31 +122367,6 @@
    "id": "062628cd8b6c87e5"
   },
   {
-   "url": "https://www.immobeguin.be/te-koop/8560-gullegem/woningen/ruime-instapklare-gezinswoning-met-garage-en-oprit-68860",
-   "source": "Immo Beguin",
-   "title": "Ruime instapklare gezinswoning met garage en oprit",
-   "city": "Gullegem",
-   "postal_code": "8560",
-   "street": "Kwadestraat 107",
-   "price": 389000,
-   "property_type": "house",
-   "bedrooms": 3,
-   "living_area_m2": 222,
-   "plot_area_m2": 420,
-   "epc_kwh": 292,
-   "image_url": "https://cdn.omnicasapictures.com/data.public/2043-20260609174123/0/228/E3639194754901883093_68860BXL.jpg?639222580079410000",
-   "description": "Op zoek naar een ruime en instapklare gezinswoning met tal van mogelijkheden? Deze verzorgde woning in Gullegem combineert comfortabele leefruimtes met…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-28",
-   "lat": 50.851805043750794,
-   "lon": 3.2047337204356707,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "050c155b49065bae"
-  },
-  {
    "url": "https://www.makelaarshuys.be/detail/kopen-grond-drongen/6997293",
    "source": "Makelaarshuys",
    "title": "Grond te koop - Ter Rivieren 17, 9031 Drongen",
@@ -123042,31 +122740,6 @@
    "checked": "2026-12-02",
    "mailed": true,
    "id": "0144d6d799b2f543"
-  },
-  {
-   "url": "https://www.immobeguin.be/te-koop/9000-gent/appartement/topgelegen-penthouse-met-2-terrassen-en-zicht-op-handelsdok-68654",
-   "source": "Immo Beguin",
-   "title": "TOPGELEGEN penthouse met 2 terrassen en zicht op Handelsdok",
-   "city": "Gent",
-   "postal_code": "9000",
-   "street": "Handelsdokkaai 3",
-   "price": 499000,
-   "property_type": "apartment",
-   "bedrooms": 2,
-   "living_area_m2": 124,
-   "plot_area_m2": 124,
-   "epc_kwh": 76,
-   "image_url": "https://cdn.omnicasapictures.com/data.public/2043-20260609174123/0/227/E1639194753548435510_68654AXL.jpg?639260955464200000",
-   "description": "Deze penthouse is werkelijk een unieke kans. TOPGELEGEN mooi recent lichtrijk appartement met 2 terrassen en zicht op het Handelsdok.  INDELING: inkom,…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-28",
-   "lat": 51.06213096019308,
-   "lon": 3.73573669091274,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "00a5af31c5746f3d"
   },
   {
    "url": "https://www.immobeguin.be/te-koop/8511-aalbeke/woningen/te-renoveren-rijwoning-met-veel-potentieel-68447",
@@ -155568,31 +155241,6 @@
    "id": "16d2b8a570e2d5c6"
   },
   {
-   "url": "https://www.makelaarshuys.be/detail/kopen-dak-appartement-appartement-wondelgem/7600223",
-   "source": "Makelaarshuys",
-   "title": "Dak appartement te koop - Gaverbulk 4/401, 9032 Wondelgem",
-   "city": "Wondelgem",
-   "postal_code": "9032",
-   "street": "Gaverbulk 4",
-   "price": 479000,
-   "property_type": "apartment",
-   "bedrooms": 2,
-   "living_area_m2": null,
-   "plot_area_m2": null,
-   "epc_kwh": null,
-   "image_url": "https://skarabeewebp.cdn.360.zabun.be/filestore/061222111147091015003235013143223108015121100111",
-   "description": "Dit stijlvolle en instapklare penthouse van 102 m², gebouwd in 2012 en nog steeds in handen van de eerste eigenaars, combineert kwaliteit, comfort en een uitstekende ligging nabij Gent.Via de inkomhal met gastentoilet en ruime berging bereikt u de li",
-   "matched_keywords": [],
-   "first_seen": "2026-10-27",
-   "lat": 51.09358769677754,
-   "lon": 3.707272907499286,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "16b06c1d8d5394bc"
-  },
-  {
    "url": "https://www.dewaele.com/nl/te-koop/8800-roeselare/huis/volledig-gerenoveerde-en-instapklare-woning-met-grote-tuin-d8800-26255-266939",
    "source": "Dewaele",
    "title": "Huis te koop in Roeselare",
@@ -160822,7 +160470,7 @@
    "lon": 3.2806887934823608,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "6c7b259e4491b090"
   },
@@ -160847,7 +160495,7 @@
    "lon": 4.711116773788913,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "6931c7d777db1928"
   },
@@ -160872,7 +160520,7 @@
    "lon": 3.3282756,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "619cda37d4c7456c"
   },
@@ -160897,7 +160545,7 @@
    "lon": 3.3373562,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "59620e4469301bcb"
   },
@@ -160922,7 +160570,7 @@
    "lon": 2.888476845970016,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "538379931dc7d311"
   },
@@ -160947,7 +160595,7 @@
    "lon": 3.3376188153362847,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "4ea71c3ddefcd934"
   },
@@ -160971,8 +160619,8 @@
    "lat": 50.8832003,
    "lon": 3.425803,
    "geo": "address",
-   "status": "option",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "45d007af7b75bc5a"
   },
@@ -160997,7 +160645,7 @@
    "lon": 3.283567335533996,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "44d40a426e7f33f0"
   },
@@ -161022,7 +160670,7 @@
    "lon": 4.36421324901689,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "42675a50b9449252"
   },
@@ -161047,7 +160695,7 @@
    "lon": 3.3032115110085822,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3d1055fa37f27de2"
   },
@@ -161073,8 +160721,8 @@
    "lat": 50.8597390639126,
    "lon": 3.3637353835605075,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3677d4a1348b0762"
   },
@@ -161128,7 +160776,7 @@
    "lon": 3.2557,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "2bcb08047b1ad9a7"
   },
@@ -161152,8 +160800,8 @@
    "lat": 50.92834261648011,
    "lon": 3.245614475975614,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "sold",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "2835938cca97e202"
   },
@@ -161178,7 +160826,7 @@
    "lon": 3.1324793347333917,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "25c4da77ff594b06"
   },
@@ -161205,7 +160853,7 @@
    "lon": 4.18115641621765,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "2064e009ede989c9"
   },
@@ -161230,7 +160878,7 @@
    "lon": 3.3032115110085822,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "13bb518f448c1adb"
   },
@@ -161257,7 +160905,7 @@
    "lon": 3.249899147408288,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "128fad695fe989de"
   },
@@ -161284,7 +160932,7 @@
    "lon": 4.4308393,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "0e32f7e0341dcf8a"
   },
@@ -161309,7 +160957,7 @@
    "lon": 3.3970477803675485,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "09bed6597d508ba5"
   },
@@ -161969,7 +161617,7 @@
    "lon": 3.2436584078556607,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f982bf8eaed551a5"
   },
@@ -161993,8 +161641,8 @@
    "lat": 50.885772630523306,
    "lon": 3.2352855379646,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f53e997b6a0bfa08"
   },
@@ -162019,7 +161667,7 @@
    "lon": 3.5947056,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d4327dd2806e536f"
   },
@@ -162044,7 +161692,7 @@
    "lon": 3.6075352,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c96a5df708d064b4"
   },
@@ -162069,7 +161717,7 @@
    "lon": 3.059991649891326,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c03592b025d81e2a"
   },
@@ -162119,7 +161767,7 @@
    "lon": 3.740194527267823,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "94c861cca5146648"
   },
@@ -162144,7 +161792,7 @@
    "lon": 3.7651,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "8d6a38f107101581"
   },
@@ -162171,7 +161819,7 @@
    "lon": 3.2566483759849185,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "823383ca32251536"
   },
@@ -162196,7 +161844,7 @@
    "lon": 3.742407,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "74697a6561f98b16"
   },
@@ -162246,7 +161894,7 @@
    "lon": 4.292584106217154,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "6bb77d1bb37f5b5b"
   },
@@ -162296,7 +161944,7 @@
    "lon": 3.243815515253497,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "6146bfdf3e03c529"
   },
@@ -162321,7 +161969,7 @@
    "lon": 3.2190893656722506,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3e4b81295a70c41b"
   },
@@ -162348,7 +161996,7 @@
    "lon": 3.2326033234065514,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3cb7bfcd8e7a4e94"
   },
@@ -162373,7 +162021,7 @@
    "lon": 3.37186,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "2e7cacbf3ac94af5"
   },
@@ -162398,7 +162046,7 @@
    "lon": 3.37186,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "273aa417b86185f5"
   },
@@ -162423,7 +162071,7 @@
    "lon": 3.324224396379052,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "25b6a2151e81123e"
   },
@@ -162448,7 +162096,7 @@
    "lon": 3.573937167187636,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "1fa7421976319c4b"
   },
@@ -162572,8 +162220,8 @@
    "lat": 50.98186,
    "lon": 3.07061,
    "geo": "address",
-   "status": "option",
-   "checked": "2026-11-27",
+   "status": "available",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "bd86d5ed7b82d0fd"
   },
@@ -163077,8 +162725,8 @@
    "lat": 50.96744,
    "lon": 3.52174,
    "geo": "address",
-   "status": "option",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "efae6df5a76bae81"
   },
@@ -163105,7 +162753,7 @@
    "lon": 5.050353966107456,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e96a1ed5e97ea14e"
   },
@@ -163155,7 +162803,7 @@
    "lon": 3.580590316671958,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c527bc3be3421f52"
   },
@@ -163180,7 +162828,7 @@
    "lon": 3.2806887934823608,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c177096c0dbefc7e"
   },
@@ -163205,7 +162853,7 @@
    "lon": 3.762185620759453,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b4c5774357c8bdd9"
   },
@@ -163230,7 +162878,7 @@
    "lon": 3.5762326,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b40c1c5f7135db6f"
   },
@@ -163255,7 +162903,7 @@
    "lon": 3.26256826445834,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ab18679078254a4d"
   },
@@ -163280,7 +162928,7 @@
    "lon": 3.413731991553559,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "8a8fdd5407b284ef"
   },
@@ -163305,7 +162953,7 @@
    "lon": 3.4092497,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "88fb1ad5af0cc62f"
   },
@@ -163330,7 +162978,7 @@
    "lon": 3.2054194311022575,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "70d6a0b4e0947ca2"
   },
@@ -163380,7 +163028,7 @@
    "lon": 3.271187730908537,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "64cb1e948e988b61"
   },
@@ -163405,7 +163053,7 @@
    "lon": 3.3667,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "432b0388779ac6b7"
   },
@@ -163430,7 +163078,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3e157cbb4d0cc3fe"
   },
@@ -163455,7 +163103,7 @@
    "lon": 3.4269972398518442,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3d42aec782b9cffb"
   },
@@ -163480,7 +163128,7 @@
    "lon": 3.41087,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3c0b10d8d8583620"
   },
@@ -163505,7 +163153,7 @@
    "lon": 3.1710684285963593,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "39ba95db9732ee9f"
   },
@@ -163530,7 +163178,7 @@
    "lon": 3.570791187846482,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "34dfb72cd010b332"
   },
@@ -163555,7 +163203,7 @@
    "lon": 3.5625324170544177,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "2375f08adf530987"
   },
@@ -163580,7 +163228,7 @@
    "lon": 3.667748599247559,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "eb3e9a42497c03d2"
   },
@@ -163605,7 +163253,7 @@
    "lon": 3.667748599247559,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9c3ecc5635fdc53f"
   },
@@ -163630,7 +163278,7 @@
    "lon": 3.667748599247559,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "4c8901a491f4acfb"
   },
@@ -163680,7 +163328,7 @@
    "lon": 3.667748599247559,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "128441720dc89f8a"
   },
@@ -163705,7 +163353,7 @@
    "lon": 3.667748599247559,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "0d0f44cd458a525a"
   },
@@ -163730,7 +163378,7 @@
    "lon": 3.2646214971765253,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "deea81ede77303c5"
   },
@@ -163755,7 +163403,7 @@
    "lon": 2.917217615894054,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cbdf3a9029538d13"
   },
@@ -163780,7 +163428,7 @@
    "lon": 3.50895,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9d320c3845224242"
   },
@@ -163829,8 +163477,8 @@
    "lat": 51.0624945296091,
    "lon": 3.6984512300609373,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "sold",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "4a69d7498d322f1c"
   },
@@ -163855,7 +163503,7 @@
    "lon": 3.3158464476732523,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "41b7055873f7b83f"
   },
@@ -163880,7 +163528,7 @@
    "lon": 3.252151183762518,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "30a86b219d7712c3"
   },
@@ -163932,7 +163580,7 @@
    "lon": 3.2002220741905942,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "0ebbd752d686abe6"
   },
@@ -164007,7 +163655,7 @@
    "lon": 3.7514055807628095,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fd3276497e11cab6"
   },
@@ -164107,7 +163755,7 @@
    "lon": 3.404768,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "eb6d80bcd5201a94"
   },
@@ -164389,31 +164037,6 @@
    "id": "cd9176ae5265dbaf"
   },
   {
-   "url": "https://www.huizinge.be/te-koop/exclusief-bezoekmoment-21-nov-op-afspraak-0",
-   "source": "Huizinge Vastgoed",
-   "title": "EXCLUSIEF BEZOEKMOMENT: 21 NOV. | OP AFSPRAAK",
-   "city": "",
-   "postal_code": "",
-   "street": "",
-   "price": 1675000,
-   "property_type": "unknown",
-   "bedrooms": 5,
-   "living_area_m2": 480,
-   "plot_area_m2": 480,
-   "epc_kwh": 198,
-   "image_url": "https://www.huizinge.be/sites/default/files/styles/responsive_190_100_300w/public/omnicasa/a68b9712d3a8a3915cfb57f63d80aae1-7302.jpg.webp?h=6ea9cba7&itok=L7ZgsCF5",
-   "description": "",
-   "matched_keywords": [],
-   "first_seen": "2026-10-16",
-   "lat": null,
-   "lon": null,
-   "geo": "",
-   "status": "available",
-   "checked": "2026-11-27",
-   "mailed": true,
-   "id": "c74c557181b8f96b"
-  },
-  {
    "url": "https://coventa.be/te-koop/residentie-herdershoek-ruim-nieuwbouwwoning-met-4-slaapkamers-in-eeklo-7/",
    "source": "Coventa",
    "title": "Residentie Herdershoek — ruim nieuwbouwwoning met 4 slaapkamers in Eeklo. | Coventa",
@@ -164684,7 +164307,7 @@
    "lon": 3.7514055807628095,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9a3bf08acbacc3fe"
   },
@@ -164737,31 +164360,6 @@
    "checked": "2026-11-30",
    "mailed": true,
    "id": "92dfb4f260c292ff"
-  },
-  {
-   "url": "https://www.huizinge.be/te-koop/exclusief-bezoekweekend-21-22-nov-op-afspraak",
-   "source": "Huizinge Vastgoed",
-   "title": "EXCLUSIEF BEZOEKWEEKEND: 21 & 22 NOV. | OP AFSPRAAK",
-   "city": "Kortrijk",
-   "postal_code": "8510",
-   "street": "",
-   "price": 875000,
-   "property_type": "unknown",
-   "bedrooms": 4,
-   "living_area_m2": 219,
-   "plot_area_m2": 219,
-   "epc_kwh": 220,
-   "image_url": "https://www.huizinge.be/sites/default/files/styles/responsive_190_100_300w/public/omnicasa/fae96f0c5a6d9dc32ebea9bd59216b16-9631.jpg.webp?h=7eabb7da&itok=-LR3m_WT",
-   "description": "",
-   "matched_keywords": [],
-   "first_seen": "2026-10-16",
-   "lat": 50.8068,
-   "lon": 3.2334,
-   "geo": "postcode",
-   "status": "available",
-   "checked": "2026-11-27",
-   "mailed": true,
-   "id": "8822094345832a19"
   },
   {
    "url": "https://vanweldenvastgoed.be/nl/aanbod/4482413/woning-te-koop-in-9000-gent",
@@ -164836,7 +164434,7 @@
    "lon": 3.7514055807628095,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "78993888d3d5b1c8"
   },
@@ -164941,6 +164539,31 @@
    "id": "6e8843b80ecd5b39"
   },
   {
+   "url": "https://www.huizinge.be/te-koop/deze-eigendom-kreeg-2023-een-volledige-metamorfose",
+   "source": "Huizinge Vastgoed",
+   "title": "Deze eigendom kreeg in 2023 een volledige metamorfose!",
+   "city": "Kortrijk",
+   "postal_code": "8510",
+   "street": "",
+   "price": 875000,
+   "property_type": "unknown",
+   "bedrooms": 4,
+   "living_area_m2": 219,
+   "plot_area_m2": 219,
+   "epc_kwh": 220,
+   "image_url": "https://www.huizinge.be/sites/default/files/styles/responsive_190_100_300w/public/omnicasa/1a61aba2e0482b6ba150d323c0926a4e-9631.jpg.webp?h=3ec75680&itok=Gijsaw0w",
+   "description": "",
+   "matched_keywords": [],
+   "first_seen": "2026-10-16",
+   "lat": 50.8068,
+   "lon": 3.2334,
+   "geo": "postcode",
+   "status": "available",
+   "checked": "2026-11-30",
+   "mailed": true,
+   "id": "6e368d05463bdc54"
+  },
+  {
    "url": "https://dwimmo.be/nl/appartement/te-koop/ledeberg/4335047/",
    "source": "DW Immo",
    "title": "2 appartementen in Ledeberg volledig nieuw met elk 1 slaapkamer",
@@ -164961,7 +164584,7 @@
    "lon": 3.7470793416976784,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "6dffa24bdc0b5e8f"
   },
@@ -165163,7 +164786,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "566b73d9717056cd"
   },
@@ -165318,6 +164941,31 @@
    "id": "47699c79ebf44458"
   },
   {
+   "url": "https://www.huizinge.be/te-koop/bijzondere-eigendom-die-zn-gelijke-niet-kent",
+   "source": "Huizinge Vastgoed",
+   "title": "Bijzondere eigendom die z'n gelijke niet kent...",
+   "city": "",
+   "postal_code": "",
+   "street": "",
+   "price": 1675000,
+   "property_type": "unknown",
+   "bedrooms": 5,
+   "living_area_m2": 480,
+   "plot_area_m2": 480,
+   "epc_kwh": 198,
+   "image_url": "https://www.huizinge.be/sites/default/files/styles/responsive_190_100_300w/public/omnicasa/61e13a6b0de2f898fd3e5c9d68b42f44-7302.jpg.webp?h=11cf1c9f&itok=7zHNS6gM",
+   "description": "",
+   "matched_keywords": [],
+   "first_seen": "2026-10-16",
+   "lat": null,
+   "lon": null,
+   "geo": "",
+   "status": "available",
+   "checked": "2026-11-30",
+   "mailed": true,
+   "id": "432c9ee88b7295ef"
+  },
+  {
    "url": "https://www.huizinge.be/te-koop/heel-leuk-en-rustig-appartement-met-garage-en-terras",
    "source": "Huizinge Vastgoed",
    "title": "Heel leuk en rustig appartement met garage en terras!",
@@ -165463,7 +165111,7 @@
    "lon": 3.7514055807628095,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "3355829655189c2d"
   },
@@ -165488,7 +165136,7 @@
    "lon": 3.7514055807628095,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "2f37f3242f0f8e44"
   },
@@ -165563,34 +165211,9 @@
    "lon": 3.7514055807628095,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "29303372dab7db8f"
-  },
-  {
-   "url": "https://www.huizinge.be/te-koop/exclusief-bouwen-met-eindeloos-zicht-over-heuvelland",
-   "source": "Huizinge Vastgoed",
-   "title": "Exclusief bouwen met eindeloos zicht over Heuvelland!",
-   "city": "Dranouter",
-   "postal_code": "8951",
-   "street": "Hillestraat 10",
-   "price": 235000,
-   "property_type": "unknown",
-   "bedrooms": null,
-   "living_area_m2": null,
-   "plot_area_m2": 630,
-   "epc_kwh": null,
-   "image_url": "",
-   "description": "",
-   "matched_keywords": [],
-   "first_seen": "2026-10-16",
-   "lat": 50.75824246211826,
-   "lon": 2.7646222470018924,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "26da18613d48ec00"
   },
   {
    "url": "https://coventa.be/te-koop/residentie-herdershoek-ruim-nieuwbouwwoning-met-4-slaapkamers-in-eeklo-5/",
@@ -165713,7 +165336,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "0daf267ed5e8c23e"
   },
@@ -165788,7 +165411,7 @@
    "lon": 4.0355,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ff491a40b5787bc6"
   },
@@ -165838,7 +165461,7 @@
    "lon": 3.185317805506008,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fd77e03dc1348d5f"
   },
@@ -165863,7 +165486,7 @@
    "lon": 3.1568,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fd5129e3bd442564"
   },
@@ -165890,7 +165513,7 @@
    "lon": 3.426060270375816,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fd363146b226580c"
   },
@@ -165992,7 +165615,7 @@
    "lon": 3.2621762563099375,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fcd9977cce42fd5e"
   },
@@ -166044,7 +165667,7 @@
    "lon": 3.39376,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fca223fc26418c90"
   },
@@ -166094,7 +165717,7 @@
    "lon": 3.745222411066329,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fc2bcf829ac64476"
   },
@@ -166119,7 +165742,7 @@
    "lon": 3.1667,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fc2991b0a67e9d22"
   },
@@ -166146,7 +165769,7 @@
    "lon": 3.39376,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fbe71411011f60af"
   },
@@ -166171,7 +165794,7 @@
    "lon": 3.26458126057483,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fbab50c91fc64404"
   },
@@ -166223,7 +165846,7 @@
    "lon": 3.674668164452786,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "fabf572a4594e3de"
   },
@@ -166273,7 +165896,7 @@
    "lon": 3.351090279898505,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f9f552bdd89ea144"
   },
@@ -166298,7 +165921,7 @@
    "lon": 3.316717663984596,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f9c7650aa9a9db52"
   },
@@ -166323,7 +165946,7 @@
    "lon": 3.287441255516266,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f971fb93c479e013"
   },
@@ -166348,7 +165971,7 @@
    "lon": 3.336631,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f9549a474178aaf7"
   },
@@ -166375,7 +165998,7 @@
    "lon": 3.34202086629499,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f9138d2729d3dce1"
   },
@@ -166400,7 +166023,7 @@
    "lon": 3.4204,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f90060479de1573e"
   },
@@ -166424,8 +166047,8 @@
    "lat": 50.74048451297039,
    "lon": 3.598374437479824,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f8ce77d80fbf8151"
   },
@@ -166452,7 +166075,7 @@
    "lon": 3.689150346695255,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f8b480089e4e56c1"
   },
@@ -166477,7 +166100,7 @@
    "lon": 3.678872836039307,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f8b45394e860bd3d"
   },
@@ -166502,7 +166125,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f82c69f4954f28a8"
   },
@@ -166529,7 +166152,7 @@
    "lon": 3.750035476007507,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f8040c49df55380f"
   },
@@ -166554,7 +166177,7 @@
    "lon": 3.29084,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f7d32966d3f7b6da"
   },
@@ -166582,7 +166205,7 @@
    "lon": 3.170993528406755,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f77bb43d84498339"
   },
@@ -166607,7 +166230,7 @@
    "lon": 3.319867076898739,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f732779a02a72a31"
   },
@@ -166634,7 +166257,7 @@
    "lon": 3.352261424567743,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f6df4be94543677f"
   },
@@ -166659,7 +166282,7 @@
    "lon": 3.3325625098361193,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f6788ce30dc4f714"
   },
@@ -166686,7 +166309,7 @@
    "lon": 4.475388342079287,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f603e72d38b0c121"
   },
@@ -166711,7 +166334,7 @@
    "lon": 5.3098,
    "geo": "city",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f57ba2f16ed76445"
   },
@@ -166736,7 +166359,7 @@
    "lon": 3.8009098086597297,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f5793744192790ee"
   },
@@ -166761,7 +166384,7 @@
    "lon": 3.217311964323428,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f572ed9f0cab7c6a"
   },
@@ -166836,7 +166459,7 @@
    "lon": 3.7438980988740114,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f47c5c0d92fcdb22"
   },
@@ -166860,8 +166483,8 @@
    "lat": 50.77078556376139,
    "lon": 3.4823499157291815,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f35c48681180fd3d"
   },
@@ -166889,7 +166512,7 @@
    "lon": 3.1424825796577123,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f3590effca5070b8"
   },
@@ -166916,7 +166539,7 @@
    "lon": 3.728435688487938,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f33566b155d4e8a0"
   },
@@ -166940,8 +166563,8 @@
    "lat": 50.79537964473571,
    "lon": 3.1869681690103175,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f3092885104b26bc"
   },
@@ -166966,7 +166589,7 @@
    "lon": 3.3385,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f27684b3ac189ed8"
   },
@@ -166991,7 +166614,7 @@
    "lon": 4.304649368811344,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f24f4b95ba25a0a0"
   },
@@ -167016,7 +166639,7 @@
    "lon": 4.038132918337619,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f1f2e0824e3de93a"
   },
@@ -167041,7 +166664,7 @@
    "lon": 3.2461415,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f1bd9100011ff744"
   },
@@ -167066,7 +166689,7 @@
    "lon": 3.3957210558739512,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "f111006b5e55265a"
   },
@@ -167116,7 +166739,7 @@
    "lon": 3.255168021833591,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "eef9ab3299da2402"
   },
@@ -167143,7 +166766,7 @@
    "lon": 3.3584602392707663,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "eda23d7df7ee98d0"
   },
@@ -167168,7 +166791,7 @@
    "lon": 3.3075991794507726,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ed92cf945f2a0140"
   },
@@ -167193,7 +166816,7 @@
    "lon": 3.71132378279553,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ed7306cbf5499781"
   },
@@ -167293,7 +166916,7 @@
    "lon": 3.6396,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ec014d9b98087f28"
   },
@@ -167321,7 +166944,7 @@
    "lon": 3.2864018273694517,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ebed53960c07b9cf"
   },
@@ -167348,7 +166971,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ebc5d2d720c0d116"
   },
@@ -167398,7 +167021,7 @@
    "lon": 3.4280244,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "eb3db2885d88c1b8"
   },
@@ -167423,7 +167046,7 @@
    "lon": 3.7430305496486325,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "eae9c03324cccd3b"
   },
@@ -167498,7 +167121,7 @@
    "lon": 3.8398,
    "geo": "city",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e96670a6671f5be3"
   },
@@ -167523,7 +167146,7 @@
    "lon": 3.4369517,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e948a5d99501d437"
   },
@@ -167548,7 +167171,7 @@
    "lon": 4.3114133,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e879b212a8a5f8da"
   },
@@ -167573,7 +167196,7 @@
    "lon": 3.3811557384999746,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e858b6abf1a57ab6"
   },
@@ -167598,7 +167221,7 @@
    "lon": 3.7543505481480355,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e8086db0d6f0debc"
   },
@@ -167625,7 +167248,7 @@
    "lon": 3.2933944185609256,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e79d8f49eed6fb49"
   },
@@ -167675,7 +167298,7 @@
    "lon": 3.29084,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e68e19ce2207fce3"
   },
@@ -167702,7 +167325,7 @@
    "lon": 3.855664844561825,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e684e6db3fb5657c"
   },
@@ -167726,8 +167349,8 @@
    "lat": 50.893509862276225,
    "lon": 3.336955479225556,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e4f1be1a937a73ee"
   },
@@ -167751,8 +167374,8 @@
    "lat": 50.77078556376139,
    "lon": 3.4823499157291815,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e4e6e91c672f438e"
   },
@@ -167827,7 +167450,7 @@
    "lon": 3.0443602881181278,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e32025a8244db33c"
   },
@@ -167951,8 +167574,8 @@
    "lat": 50.77078556376139,
    "lon": 3.4823499157291815,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e1fb611237449d5f"
   },
@@ -167977,7 +167600,7 @@
    "lon": 3.065615049918063,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e1a5a4f10d88767d"
   },
@@ -168002,7 +167625,7 @@
    "lon": 3.7459006862212587,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e15961ed80e4d5bb"
   },
@@ -168027,7 +167650,7 @@
    "lon": 3.2036519570605386,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e106f6c81b3cadff"
   },
@@ -168052,7 +167675,7 @@
    "lon": 3.7269662795670846,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e0cfd26b09d7f1ef"
   },
@@ -168077,7 +167700,7 @@
    "lon": 3.7167,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "e0a6b407bb46ba4f"
   },
@@ -168127,7 +167750,7 @@
    "lon": 3.2738036878405388,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dfcb8316f3c4d7cc"
   },
@@ -168179,7 +167802,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "df698b08f69b28b6"
   },
@@ -168204,7 +167827,7 @@
    "lon": 3.2222122364941472,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "df663002ca317b36"
   },
@@ -168229,7 +167852,7 @@
    "lon": 3.6949575502770458,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "df2e61ff91af2fd5"
   },
@@ -168254,7 +167877,7 @@
    "lon": 4.1614,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "df0041aaac2ff55a"
   },
@@ -168304,7 +167927,7 @@
    "lon": 3.7526350502935255,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "de34fe36c8a1a9c7"
   },
@@ -168331,7 +167954,7 @@
    "lon": 3.351684975486486,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ddfec9ed4c1ec131"
   },
@@ -168356,7 +167979,7 @@
    "lon": 4.038132918337619,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dde4b997eacb1966"
   },
@@ -168381,7 +168004,7 @@
    "lon": 3.3542,
    "geo": "city",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ddbdec7a209b4c22"
   },
@@ -168406,7 +168029,7 @@
    "lon": 2.8887084005236843,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dd77e0f01c404fc2"
   },
@@ -168430,8 +168053,8 @@
    "lat": 51.06296452439025,
    "lon": 3.701676362233023,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dcd952fc1258927b"
   },
@@ -168456,7 +168079,7 @@
    "lon": 3.3553972487894295,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dc68d72999e114a9"
   },
@@ -168481,7 +168104,7 @@
    "lon": 3.2134428655109306,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dc47509781db15d4"
   },
@@ -168506,7 +168129,7 @@
    "lon": 3.424387910407102,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dc3cd634e76deca6"
   },
@@ -168531,7 +168154,7 @@
    "lon": 3.7863103227423562,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dc23470ab01ac08d"
   },
@@ -168557,8 +168180,8 @@
    "lat": 51.09517106456724,
    "lon": 3.7648164243725595,
    "geo": "address",
-   "status": "option",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "dbbdf55c30c859bb"
   },
@@ -168583,7 +168206,7 @@
    "lon": 3.245659816334528,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "db17db95a51ce5b2"
   },
@@ -168608,7 +168231,7 @@
    "lon": 3.4204,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "daa1ecc80306d30c"
   },
@@ -168635,7 +168258,7 @@
    "lon": 4.136448544087293,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d9ea316b72ef23fa"
   },
@@ -168660,7 +168283,7 @@
    "lon": 4.0355,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d9d55e8bc76e191f"
   },
@@ -168685,7 +168308,7 @@
    "lon": 3.122015622777478,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d9cac8f81976ff91"
   },
@@ -168710,7 +168333,7 @@
    "lon": 3.06369,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d9b9574340447008"
   },
@@ -168737,7 +168360,7 @@
    "lon": 3.5667152226671175,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d739278ddbf520ac"
   },
@@ -168762,7 +168385,7 @@
    "lon": 3.5592059473581705,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d702373f2558633a"
   },
@@ -168787,7 +168410,7 @@
    "lon": 2.870813029605104,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d6d8a56066f67683"
   },
@@ -168812,7 +168435,7 @@
    "lon": 3.4826928,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d6d4aea471c32f17"
   },
@@ -168837,7 +168460,7 @@
    "lon": 3.3186651247592693,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d5eaf8f4237738b4"
   },
@@ -168864,7 +168487,7 @@
    "lon": 3.2714994169530436,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d5abadb1b669ef32"
   },
@@ -168889,7 +168512,7 @@
    "lon": 3.3325625098361193,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d573044e1ab76bab"
   },
@@ -168914,7 +168537,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d4e9b74a5575c4cd"
   },
@@ -168964,7 +168587,7 @@
    "lon": 3.4305,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d45400cf396ab858"
   },
@@ -168989,7 +168612,7 @@
    "lon": 3.41373,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d2d726c07af52b15"
   },
@@ -169014,7 +168637,7 @@
    "lon": 3.79974,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d272bc4fd3ba82b0"
   },
@@ -169089,7 +168712,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d1aa3416b9a1b2f1"
   },
@@ -169164,7 +168787,7 @@
    "lon": 2.9095774146222655,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d097d96f1828505e"
   },
@@ -169189,7 +168812,7 @@
    "lon": 4.038132918337619,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d039b0bba71958b6"
   },
@@ -169214,7 +168837,7 @@
    "lon": 3.71226525768763,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d0185a912067244e"
   },
@@ -169239,7 +168862,7 @@
    "lon": 3.133007,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d01674d206da262c"
   },
@@ -169264,7 +168887,7 @@
    "lon": 4.0355,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "d009635fd6ab620f"
   },
@@ -169314,7 +168937,7 @@
    "lon": 4.038132918337619,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cff60edeaf89f782"
   },
@@ -169364,7 +168987,7 @@
    "lon": 3.3385,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ce85560733c99d8b"
   },
@@ -169416,7 +169039,7 @@
    "lon": 3.332375117675973,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ce319f4aa398d92b"
   },
@@ -169441,7 +169064,7 @@
    "lon": 3.7430305496486325,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ce0eb2d52945781a"
   },
@@ -169466,7 +169089,7 @@
    "lon": 3.3089375163320693,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cdfb116a362fe3d1"
   },
@@ -169518,7 +169141,7 @@
    "lon": 3.7726289597707616,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cdf05733bd84c5f7"
   },
@@ -169542,8 +169165,8 @@
    "lat": 50.73722395378327,
    "lon": 3.622875692468116,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cd583058d17240f9"
   },
@@ -169568,7 +169191,7 @@
    "lon": 3.332375117675973,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ccd27fffddedcccc"
   },
@@ -169592,8 +169215,8 @@
    "lat": 51.00995952432926,
    "lon": 4.000198638479551,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ccc6c92e7ca07681"
   },
@@ -169668,7 +169291,7 @@
    "lon": 3.4961568856001457,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cbc642486ac58ffb"
   },
@@ -169718,7 +169341,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cade886d952fbd5a"
   },
@@ -169743,7 +169366,7 @@
    "lon": 3.2741888568575006,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "cab3e04be1956e95"
   },
@@ -169768,7 +169391,7 @@
    "lon": 3.7610903420780435,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ca9024554a7b7a6e"
   },
@@ -169793,7 +169416,7 @@
    "lon": 4.0355,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ca68518add020306"
   },
@@ -169820,7 +169443,7 @@
    "lon": 3.2000392600682934,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ca4933bc4f36852b"
   },
@@ -169949,7 +169572,7 @@
    "lon": 3.762308528617669,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c8d23fd6136831be"
   },
@@ -169974,7 +169597,7 @@
    "lon": 3.318053784522621,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c8ccb6e3b535cb73"
   },
@@ -169998,8 +169621,8 @@
    "lat": 51.13270574957733,
    "lon": 3.5999085684543846,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "option",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c8b3d396b9b95a28"
   },
@@ -170049,7 +169672,7 @@
    "lon": 3.8078,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c86b951c9e1eba3b"
   },
@@ -170099,7 +169722,7 @@
    "lon": 3.3094,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c7f203d42d355043"
   },
@@ -170124,7 +169747,7 @@
    "lon": 4.0355,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c7d8535704470f15"
   },
@@ -170149,7 +169772,7 @@
    "lon": 3.173199575775695,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c7c8945c4d3d9297"
   },
@@ -170198,8 +169821,8 @@
    "lat": 50.77078556376139,
    "lon": 3.4823499157291815,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c75c606e5d1a34d2"
   },
@@ -170226,7 +169849,7 @@
    "lon": 3.3385,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c7375e7ee2515a68"
   },
@@ -170253,7 +169876,7 @@
    "lon": 3.2329009379603466,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c726f9e4b84144d6"
   },
@@ -170303,7 +169926,7 @@
    "lon": 3.735977861607023,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c6a59593e1be3fb8"
   },
@@ -170382,7 +170005,7 @@
    "lon": 3.678872836039307,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c69002efd12db9a4"
   },
@@ -170407,7 +170030,7 @@
    "lon": 3.1974,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c66acad6b25f62a7"
   },
@@ -170432,7 +170055,7 @@
    "lon": 3.5320571553695563,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c63386cdc647866e"
   },
@@ -170457,7 +170080,7 @@
    "lon": 3.627478333278982,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c62792c5e2d2074f"
   },
@@ -170482,7 +170105,7 @@
    "lon": 3.4288472414138265,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c617ab63be4107ff"
   },
@@ -170532,7 +170155,7 @@
    "lon": 3.280059393932896,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c5746d7d18702d9a"
   },
@@ -170584,7 +170207,7 @@
    "lon": 3.332375117675973,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c4ad148ce113b2c9"
   },
@@ -170609,7 +170232,7 @@
    "lon": 3.7815505892337,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c466159e57969e2b"
   },
@@ -170634,7 +170257,7 @@
    "lon": 3.36752,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c44d06b3f46d9c32"
   },
@@ -170661,7 +170284,7 @@
    "lon": 3.2442078499656084,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c4468cb31f771d83"
   },
@@ -170736,7 +170359,7 @@
    "lon": 3.7084534,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c3cf56b1bab945b3"
   },
@@ -170761,7 +170384,7 @@
    "lon": 3.2502696,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c37005b255405574"
   },
@@ -170786,7 +170409,7 @@
    "lon": 3.4331011643417315,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c30b0250c10ab94d"
   },
@@ -170811,7 +170434,7 @@
    "lon": 3.8616350381684317,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c2c4b6db557a7144"
   },
@@ -170836,7 +170459,7 @@
    "lon": 3.7452821566412635,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c2b4844b6f6acbda"
   },
@@ -170863,7 +170486,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c299ba7ea7b7d77b"
   },
@@ -170888,7 +170511,7 @@
    "lon": 3.8148845459623995,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c1aeed5f2837dd88"
   },
@@ -170913,7 +170536,7 @@
    "lon": 3.4305,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c19b3dd1488fc6ea"
   },
@@ -170938,7 +170561,7 @@
    "lon": 3.227347994765411,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c18ca45fb148e197"
   },
@@ -170963,7 +170586,7 @@
    "lon": 3.1667,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "c17d5a59455d939a"
   },
@@ -171013,7 +170636,7 @@
    "lon": 3.217741842786663,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "bff472fb9d7063aa"
   },
@@ -171038,7 +170661,7 @@
    "lon": 3.2154031997290535,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "befef65d6fc27791"
   },
@@ -171062,8 +170685,8 @@
    "lat": 51.09458613502405,
    "lon": 3.7162381641339066,
    "geo": "address",
-   "status": "option",
-   "checked": "2026-11-27",
+   "status": "available",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "bec38dd5872333b4"
   },
@@ -171088,7 +170711,7 @@
    "lon": 3.2873687215362857,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "be3b5074fd89db6d"
   },
@@ -171138,7 +170761,7 @@
    "lon": 3.755838300228993,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "bdf94ff2e795a338"
   },
@@ -171165,7 +170788,7 @@
    "lon": 3.7440019648303666,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "bd343ebf903c3941"
   },
@@ -171190,7 +170813,7 @@
    "lon": 4.9735662017699696,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "bc5a8e28b7cbd5ac"
   },
@@ -171290,7 +170913,7 @@
    "lon": 3.7123674829759743,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "bb5137d21fd6a2d7"
   },
@@ -171318,7 +170941,7 @@
    "lon": 3.558525995589505,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "bae01b8a74c97581"
   },
@@ -171368,7 +170991,7 @@
    "lon": 3.707607047815135,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ba6c4b2150e85dbd"
   },
@@ -171423,7 +171046,7 @@
    "lon": 3.2784569109244805,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b9e40bc1f5dda258"
   },
@@ -171448,7 +171071,7 @@
    "lon": 3.735977861607023,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b9789e2326ac8964"
   },
@@ -171473,7 +171096,7 @@
    "lon": 4.834213,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b976bd0468fba865"
   },
@@ -171525,7 +171148,7 @@
    "lon": 3.2693383,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b94d2e1437a202c5"
   },
@@ -171575,7 +171198,7 @@
    "lon": 3.2571073676381617,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b8c950f179f82663"
   },
@@ -171600,7 +171223,7 @@
    "lon": 3.091887537173761,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b730fca0ad78bdcf"
   },
@@ -171625,7 +171248,7 @@
    "lon": 3.2232831555273913,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b674e1dd88667275"
   },
@@ -171650,7 +171273,7 @@
    "lon": 3.2690273853918383,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b64882a080c4c230"
   },
@@ -171677,7 +171300,7 @@
    "lon": 3.1881551954306504,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b644e7a842c97596"
   },
@@ -171702,7 +171325,7 @@
    "lon": 3.5367356488798865,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b616aaa4a3a9dad0"
   },
@@ -171727,7 +171350,7 @@
    "lon": 3.2649,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b5f1f875b8725bbd"
   },
@@ -171752,7 +171375,7 @@
    "lon": 3.2058817887590774,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b5e70d86bd37d18a"
   },
@@ -171777,7 +171400,7 @@
    "lon": 4.219522556671011,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b59a0786a08f95d6"
   },
@@ -171826,8 +171449,8 @@
    "lat": 50.77078556376139,
    "lon": 3.4823499157291815,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b47df06fbff25b7e"
   },
@@ -171852,7 +171475,7 @@
    "lon": 3.1568,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b46d663d97b41fd8"
   },
@@ -171877,7 +171500,7 @@
    "lon": 3.3385,
    "geo": "city",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b44d3078bacfb10d"
   },
@@ -171904,7 +171527,7 @@
    "lon": 3.3094,
    "geo": "city",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b41ff9407b6ec531"
   },
@@ -171929,7 +171552,7 @@
    "lon": 3.1667,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b3aa7095af86fe6d"
   },
@@ -171954,7 +171577,7 @@
    "lon": 3.1219183302355757,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b3a54e0a88de0aca"
   },
@@ -171979,7 +171602,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b37496cf76e60f68"
   },
@@ -172004,7 +171627,7 @@
    "lon": 3.742885604940259,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b36bf9bc70292b3a"
   },
@@ -172029,7 +171652,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b1963ca63d9888de"
   },
@@ -172053,8 +171676,8 @@
    "lat": 50.77078556376139,
    "lon": 3.4823499157291815,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b155af98a2acb892"
   },
@@ -172079,7 +171702,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "b081a1274e4088a1"
   },
@@ -172107,7 +171730,7 @@
    "lon": 3.275935262242463,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "afe573464d54d176"
   },
@@ -172157,7 +171780,7 @@
    "lon": 3.231221,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "aedf4e3ef9d15dca"
   },
@@ -172182,7 +171805,7 @@
    "lon": 5.6335,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ae8b3599c95b8757"
   },
@@ -172232,7 +171855,7 @@
    "lon": 3.745991647074977,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "adef6693ef778780"
   },
@@ -172257,7 +171880,7 @@
    "lon": 3.2138903502806233,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "adea38ecb45a3480"
   },
@@ -172282,7 +171905,7 @@
    "lon": 3.1667,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "adca1610bba62380"
   },
@@ -172307,7 +171930,7 @@
    "lon": 3.7073312922869257,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ad967fe7c9dc0914"
   },
@@ -172332,7 +171955,7 @@
    "lon": 4.038132918337619,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "acb3c88ea4450ff2"
   },
@@ -172382,7 +172005,7 @@
    "lon": 4.0226939,
    "geo": "street",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ac939615afed7708"
   },
@@ -172434,7 +172057,7 @@
    "lon": 3.5190588,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "ac03fc913cb0731f"
   },
@@ -172486,7 +172109,7 @@
    "lon": 3.6112389558027664,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "aae560a348bb01f6"
   },
@@ -172513,7 +172136,7 @@
    "lon": 3.3385,
    "geo": "postcode",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "aad80f98bd773755"
   },
@@ -172538,7 +172161,7 @@
    "lon": 4.0226939,
    "geo": "street",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "aa244f22b7c5d7b7"
   },
@@ -172563,7 +172186,7 @@
    "lon": 3.29084,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "aa02b01926d42fb7"
   },
@@ -172588,7 +172211,7 @@
    "lon": 3.404638,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a96efe560c1052e9"
   },
@@ -172613,7 +172236,7 @@
    "lon": 3.2253,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a95dec8bcfb40d0f"
   },
@@ -172640,7 +172263,7 @@
    "lon": 3.4535021990264902,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a95a319248a4bde0"
   },
@@ -172665,7 +172288,7 @@
    "lon": 3.803312033122795,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a928c26c69070a2d"
   },
@@ -172692,7 +172315,7 @@
    "lon": 3.426082883299049,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a905ae94f6057ad5"
   },
@@ -172744,7 +172367,7 @@
    "lon": 3.5253835564731966,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a88829450c6a8893"
   },
@@ -172769,7 +172392,7 @@
    "lon": 3.2092264880544326,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a85abc9e701fb991"
   },
@@ -172871,7 +172494,7 @@
    "lon": 3.6042103,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a702e1fc27918419"
   },
@@ -172921,7 +172544,7 @@
    "lon": 3.6256983687427895,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a616913783735043"
   },
@@ -172948,7 +172571,7 @@
    "lon": 3.2283078342723384,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a609b45372c7c3d1"
   },
@@ -172973,7 +172596,7 @@
    "lon": 3.61187559737581,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a5fc9f4fbaab3bae"
   },
@@ -172998,7 +172621,7 @@
    "lon": 3.2649,
    "geo": "city",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a5ea34b54ecba70e"
   },
@@ -173023,7 +172646,7 @@
    "lon": 3.261898510081009,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a5a8d80919d95cdc"
   },
@@ -173048,7 +172671,7 @@
    "lon": 3.2690273853918383,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a59239afb40e913d"
   },
@@ -173075,7 +172698,7 @@
    "lon": 3.395929,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a5597d76beb4965e"
   },
@@ -173125,7 +172748,7 @@
    "lon": 3.3581389,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a3a10e4e097b11da"
   },
@@ -173152,7 +172775,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a389d55940af737f"
   },
@@ -173177,7 +172800,7 @@
    "lon": 3.126139034371525,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a36eec00ed8bfaa9"
   },
@@ -173229,7 +172852,7 @@
    "lon": 3.26164,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a2569e87c761731c"
   },
@@ -173254,7 +172877,7 @@
    "lon": 3.46681,
    "geo": "address",
    "status": "option",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a1992623c1264501"
   },
@@ -173304,7 +172927,7 @@
    "lon": 3.332375117675973,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a0afa717a13928d0"
   },
@@ -173354,7 +172977,7 @@
    "lon": 3.377361493248804,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "a00ae3cac13e7af9"
   },
@@ -173379,7 +173002,7 @@
    "lon": 3.332375117675973,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9dd208995392a693"
   },
@@ -173403,8 +173026,8 @@
    "lat": 50.797886768964574,
    "lon": 3.367705624683102,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9dc2e4e2e06dd145"
   },
@@ -173429,7 +173052,7 @@
    "lon": 4.038132918337619,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9cfbb09c59755300"
   },
@@ -173454,7 +173077,7 @@
    "lon": 3.200134730449137,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9ccd6a716b0c7e35"
   },
@@ -173479,7 +173102,7 @@
    "lon": 3.1953553125206167,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "9cc277453391077b"
   },
@@ -173935,8 +173558,8 @@
    "lat": 51.1216,
    "lon": 3.79967,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-11-27",
+   "status": "gone",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "96deaeeeca4682d5"
   },
@@ -176893,7 +176516,7 @@
    "lon": 3.81898,
    "geo": "address",
    "status": "available",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "mailed": true,
    "id": "6b99686dd431ba3b"
   },
@@ -177633,31 +177256,6 @@
    "checked": "2026-12-01",
    "mailed": true,
    "id": "63b291437afd4081"
-  },
-  {
-   "url": "https://www.wijsvastgoed.be/detail/te-koop-woning-sint-laureins/7630399",
-   "source": "Wijs Vastgoed",
-   "title": "Woning te koop - Jeronymus Lauwerijnstraat 25, 9988 Sint-Laureins",
-   "city": "Sint-Laureins",
-   "postal_code": "9988",
-   "street": "Jeronymus Lauwerijnstraat 25",
-   "price": 445000,
-   "property_type": "house",
-   "bedrooms": 3,
-   "living_area_m2": 586,
-   "plot_area_m2": 586,
-   "epc_kwh": null,
-   "image_url": "https://skarabeewebp.cdn.360.zabun.be/filestore/180000003096037255014035059101138063139085049101/watermark/158194169128010011024255100085009113106080114127",
-   "description": "Op zoek naar een karaktervolle, instapklare woning op een rustige en aangename locatie? Deze bijzonder charmante open bebouwing uit 1998 combineert een unieke architecturale stijl met comfort, ruimte en een uitstekend onderhouden geheel.De woning wer",
-   "matched_keywords": [],
-   "first_seen": "2026-10-15",
-   "lat": 51.27335854067593,
-   "lon": 3.626603314981707,
-   "geo": "address",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "637021552c9b8b29"
   },
   {
    "url": "https://kleyo.be/te-koop/8800-Roeselare/lichtrijke-gezinswoning-met-tuin-te-koop-in-roeselare/169984b5-a57a-4292-9241-b7ea4b011b5b",
@@ -180490,31 +180088,6 @@
    "id": "3eae5f8c6a73ee02"
   },
   {
-   "url": "https://immodebo.be/nl/aanbod/4305601/huis-te-koop-in-8500-kortrijk",
-   "source": "Immo Debo",
-   "title": "Betaalbare starterswoning met stadsterras nabij het centrum van Kortrijk.",
-   "city": "Kortrijk",
-   "postal_code": "8500",
-   "street": "Brugsesteenweg 73",
-   "price": null,
-   "property_type": "house",
-   "bedrooms": 2,
-   "living_area_m2": 140,
-   "plot_area_m2": 90,
-   "epc_kwh": 397,
-   "image_url": "https://immodebo.be/proxy-image?url=https%3A%2F%2Ffiles.zabun.be%2Fupload%2F290%2Fimages%2F2951d0bdf960b11f6fecabc9e28c585a97f3c96584816d9f162b767bb74b9b0b.jpg",
-   "description": "Betaalbare starterswoning met stadsterras nabij het centrum van KortrijkDeze charmante rijwoning biedt ca. 140 m² woonoppervlakte en combineert gezellig wonen met een praktische indeling.De leefruimte met gashaard vormt het hart van de woning en zorgt voor een aangename, huiselijke sfeer. Verder beschikt de woning over twee ruime slaapkamers en een zolder die extra mogelijkheden biedt, bijvoorbeeld voor een bijkomende kamer of hobbyruimte.De woning is goed onderhouden, waardoor je er onmiddellijk kan wonen en ze stap voor stap verder kan aanpassen aan je eigen stijl. Achteraan bevindt zich een gezellig stadsterras waar je in alle rust kan genieten van het terras.Een ideale woning voor starters of wie op zoek is naar een betaalbare woning op een centrale ligging nabij het centrum van Kortrijk.",
-   "matched_keywords": [],
-   "first_seen": "2026-10-15",
-   "lat": 50.83764660659977,
-   "lon": 3.262055293526378,
-   "geo": "address",
-   "status": "sold",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "3e5468d3c56ec268"
-  },
-  {
    "url": "https://immoboss.be/nl/aanbod/4478650/huis-te-koop-in-9690-kluisbergen",
    "source": "Immo Boss",
    "title": "Halfopen bebouwing op (712m2) met garage en tuin te Ruien",
@@ -181980,31 +181553,6 @@
    "checked": "2026-11-30",
    "mailed": true,
    "id": "28ef151e44812ef9"
-  },
-  {
-   "url": "https://www.real-immo.be/nl/te-koop/sparrentuin-22-8790-waregem-4480444-vkw193",
-   "source": "Realimmo",
-   "title": "Ruime half open woning met 4 slaapkamers in een rustige woonwijk",
-   "city": "Waregem",
-   "postal_code": "8790",
-   "street": "",
-   "price": 355000,
-   "property_type": "house",
-   "bedrooms": 4,
-   "living_area_m2": 189,
-   "plot_area_m2": 368,
-   "epc_kwh": 394,
-   "image_url": "https://www.real-immo.be/uploads/zabun/_1200x630_crop_center-center_82_none/3746002420000030778.jpg?v=1792030775",
-   "description": "Ligging Deze ruime halfopen bebouwing is gelegen in een rustige en kindvriendelijke woonwijk in Sint-Eloois-Vijve. Dankzij de uitstekende ligging bevinden…",
-   "matched_keywords": [],
-   "first_seen": "2026-10-15",
-   "lat": 50.889,
-   "lon": 3.4276,
-   "geo": "postcode",
-   "status": "gone",
-   "checked": "2026-11-03",
-   "mailed": true,
-   "id": "28bb525c68ee1fb5"
   },
   {
    "url": "https://vanweldenvastgoed.be/nl/aanbod/4450986/studio-te-koop-in-9000-gent",

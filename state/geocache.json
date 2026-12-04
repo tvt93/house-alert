@@ -618,6 +618,11 @@
    "level": "address",
    "lon": 3.8765486855968843
   },
+  "baliestraat 30|9000|gent": {
+   "lat": 51.040331098477985,
+   "level": "address",
+   "lon": 3.716445268123064
+  },
   "baljuwstraat 12|8720|dentergem": {
    "lat": 50.96494339971452,
    "level": "address",
@@ -1005,6 +1010,11 @@
    "lat": 51.05259114191443,
    "level": "address",
    "lon": 3.7226629507126
+  },
+  "bennesteeg 7||gent": {
+   "lat": 51.05264684816907,
+   "level": "address",
+   "lon": 3.724119938023238
   },
   "benninckstraat 24|9940|ertvelde": {
    "lat": 51.17937342029856,
@@ -3843,6 +3853,11 @@
    "level": "address",
    "lon": 3.713324221661306
   },
+  "franslaan 121|8620|nieuwpoort": {
+   "lat": 51.143935026697186,
+   "level": "address",
+   "lon": 2.7069992446910263
+  },
   "franslaan 7|8620|nieuwpoort": {
    "lat": 51.15011611600121,
    "level": "address",
@@ -6046,6 +6061,11 @@
    "level": "address",
    "lon": 4.360964150673511
   },
+  "ijzerstraat 7|8370|blankenberge": {
+   "lat": 51.312133344163364,
+   "level": "address",
+   "lon": 3.1219647994596613
+  },
   "ijzerwegstraat 9|8930|lauwe": {
    "lat": 50.792374230512,
    "level": "address",
@@ -6757,6 +6777,11 @@
    "lat": 50.824406823015316,
    "level": "address",
    "lon": 3.4941663790333863
+  },
+  "katteboomstraat 4|8870|izegem": {
+   "lat": 50.910323752583686,
+   "level": "address",
+   "lon": 3.229973221514769
   },
   "katteburgstraat 3|8480|ichtegem": {
    "lat": 51.10402329261934,
@@ -9411,6 +9436,11 @@
    "level": "address",
    "lon": 4.1342210713422265
   },
+  "meersstraat 9|9000|gent": {
+   "lat": 51.040822703685784,
+   "level": "address",
+   "lon": 3.716750264002943
+  },
   "meerstraat 40|9860|oosterzele": {
    "lat": 50.9547098843749,
    "level": "address",
@@ -10258,6 +10288,16 @@
    "level": "address",
    "lon": 4.1388678
   },
+  "nieuwstraat 14|9890|gavere": {
+   "lat": 50.92918364876354,
+   "level": "address",
+   "lon": 3.6583351288298354
+  },
+  "nieuwstraat 16|9890|gavere": {
+   "lat": 50.929191784873986,
+   "level": "address",
+   "lon": 3.6582533545704052
+  },
   "nieuwstraat 1|8530|harelbeke": {
    "lat": 50.85155354587337,
    "level": "address",
@@ -10769,6 +10809,11 @@
    "lat": 50.920516180796405,
    "level": "address",
    "lon": 3.2557566807113965
+  },
+  "ooststraat 27|8630|veurne": {
+   "lat": 51.07277790411012,
+   "level": "address",
+   "lon": 2.6650312150862496
   },
   "ooststraat 62|8630|veurne": {
    "lat": 51.0731201801462,
@@ -11469,6 +11514,11 @@
    "level": "address",
    "lon": 3.5667152226671175
   },
+  "patersstraat 94|2300|turnhout": {
+   "lat": 51.3268676,
+   "level": "address",
+   "lon": 4.9497215
+  },
   "patotterij 22|9111|belsele": {
    "lat": 51.13055093150354,
    "level": "address",
@@ -11970,6 +12020,11 @@
    "lat": 50.8050029726386,
    "level": "address",
    "lon": 3.2326033234065514
+  },
+  "president kennedylaan 3|8870|emelgem": {
+   "lat": 50.930434771149514,
+   "level": "address",
+   "lon": 3.2120529791581887
   },
   "president kennedypark 1|8500|kortrijk": {
    "lat": 50.80323634800551,

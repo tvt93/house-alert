@@ -1429,6 +1429,11 @@
    "level": "address",
    "lon": 3.14738439126681
   },
+  "boudewijnlaan 107|9300|aalst": {
+   "lat": 50.943551007700016,
+   "level": "address",
+   "lon": 4.0213473564241
+  },
   "boudewijnlaan 19|8540|deerlijk": {
    "lat": 50.85996630073187,
    "level": "address",
@@ -2485,6 +2490,11 @@
   "de la haute cour 5|7620|jollain-merlin": {
    "level": "none"
   },
+  "de lescluzestraat 42|2600|antwerpen": {
+   "lat": 51.19504614919327,
+   "level": "address",
+   "lon": 4.413030580236744
+  },
   "de maerestraat 4|8301|knokke-heist": {
    "lat": 51.340250701645424,
    "level": "address",
@@ -3240,6 +3250,11 @@
    "lat": 51.0792863,
    "level": "address",
    "lon": 2.5792864
+  },
+  "duinkerkekeiweg 16|8660|de panne": {
+   "lat": 51.07344698871295,
+   "level": "address",
+   "lon": 2.5939269188333296
   },
   "duinkerkelaan 118|8660|de panne": {
    "lat": 51.098288845088796,
@@ -8152,6 +8167,11 @@
    "level": "address",
    "lon": 3.7310362942637494
   },
+  "kruisbeeldstraat 79|9220|hamme": {
+   "lat": 51.09607861166993,
+   "level": "address",
+   "lon": 4.1160474786364984
+  },
   "kruissteenweg 32|3700|tongeren-borgloon": {
    "lat": 50.77920114780634,
    "level": "address",
@@ -11790,6 +11810,11 @@
    "level": "address",
    "lon": 3.9391160913060994
   },
+  "plaats-vondel 14|3272|testelt": {
+   "lat": 51.01553165020665,
+   "level": "address",
+   "lon": 4.955860061277215
+  },
   "place 64|7880|vloesberg": {
    "lat": 50.736601392440335,
    "level": "address",
@@ -15048,6 +15073,11 @@
   },
   "uitstekend gelegen sint jansstraat 149|8790|waregem": {
    "level": "none"
+  },
+  "vaartstraat 14|8710|wielsbeke": {
+   "lat": 50.901975496382065,
+   "level": "address",
+   "lon": 3.3423609812357653
   },
   "vaartstraat 1|8770|ingelmunster": {
    "lat": 50.91472388957338,

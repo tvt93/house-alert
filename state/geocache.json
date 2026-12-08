@@ -68,6 +68,11 @@
    "level": "address",
    "lon": 2.715106963637213
   },
+  "abeelstraat 8|9000|gent": {
+   "lat": 51.04992406417773,
+   "level": "address",
+   "lon": 3.7322083144061264
+  },
   "abraham voortmanstraat 4|9000|gent": {
    "lat": 51.06536647278639,
    "level": "address",
@@ -1404,6 +1409,11 @@
    "level": "address",
    "lon": 3.414269970019912
   },
+  "bossuitstraat 130|8550|zwevegem": {
+   "lat": 50.7596664,
+   "level": "address",
+   "lon": 3.4064587
+  },
   "bosvijverdreef 28|9880|aalter": {
    "lat": 51.070962800160075,
    "level": "address",
@@ -1606,6 +1616,16 @@
    "lat": 50.951270865219314,
    "level": "address",
    "lon": 3.246219990772094
+  },
+  "bruggestraat 123|8770|ingelmunster": {
+   "lat": 50.92667359485181,
+   "level": "address",
+   "lon": 3.253047779375118
+  },
+  "bruggestraat 141|8820|torhout": {
+   "lat": 51.07864057889,
+   "level": "address",
+   "lon": 3.113210146298535
   },
   "bruggestraat 15|8750|zwevezele": {
    "lat": 51.03696340680525,
@@ -3708,6 +3728,11 @@
    "level": "address",
    "lon": 3.214113443546784
   },
+  "fernand tavernestraat 34|9400|ninove": {
+   "lat": 50.83996527242397,
+   "level": "address",
+   "lon": 4.027243083477229
+  },
   "filaturestraat 32|9000|gent": {
    "lat": 51.066940696975095,
    "level": "address",
@@ -4331,6 +4356,11 @@
    "lat": 50.96443561002764,
    "level": "address",
    "lon": 3.11687337011362
+  },
+  "gitsestraat 77|8800|roeselare": {
+   "lat": 50.953750035181905,
+   "level": "address",
+   "lon": 3.1183677675159935
   },
   "gladiolenstraat 28|8800|roeselare": {
    "lat": 50.940578893994754,
@@ -8148,6 +8178,11 @@
    "level": "address",
    "lon": 3.7208934785994923
   },
+  "kromme elleboogstraat 2||lede": {
+   "lat": 50.97561389024175,
+   "level": "address",
+   "lon": 3.995929052686006
+  },
   "kromme olm 9|8501|heule": {
    "lat": 50.84711394618662,
    "level": "address",
@@ -8306,6 +8341,11 @@
    "lat": 51.03261825259767,
    "level": "address",
    "lon": 3.8042508949408806
+  },
+  "laarnesteenweg 32||wetteren": {
+   "lat": 51.014480248709496,
+   "level": "address",
+   "lon": 3.8726480518978765
   },
   "ladeuze 7|9680|etikhove": {
    "lat": 50.82182284466768,
@@ -9162,6 +9202,11 @@
    "level": "address",
    "lon": 3.7174083285469695
   },
+  "mandeldreef 43|8800|roeselare": {
+   "lat": 50.95348468858777,
+   "level": "address",
+   "lon": 3.133876287525642
+  },
   "mandellaan 67|8800|roeselare": {
    "lat": 50.95668723680056,
    "level": "address",
@@ -9190,6 +9235,11 @@
   "maquisstraat 13|9600|ronse": {
    "lat": 50.7284066,
    "lon": 3.6387791
+  },
+  "marais des soeurs 29|7880|flobecq": {
+   "lat": 50.7389967,
+   "level": "address",
+   "lon": 3.749128
   },
   "marais des soeurs 29|7880|vloesberg": {
    "lat": 50.7389967,
@@ -9365,6 +9415,11 @@
    "lat": 51.047606179906055,
    "level": "address",
    "lon": 3.710562352272484
+  },
+  "martelaarslaan 330|9000|gent": {
+   "lat": 51.04770438102199,
+   "level": "address",
+   "lon": 3.7104242109520493
   },
   "martelaarslaan 381|9000|gent": {
    "lat": 51.04800545327538,
@@ -13390,6 +13445,11 @@
    "level": "address",
    "lon": 2.6308108491193094
   },
+  "schoonmeersstraat 24|9000|gent": {
+   "lat": 51.030651053242266,
+   "level": "address",
+   "lon": 3.7045078520664743
+  },
   "schoorbakkestraat 33|8600|pervijze": {
    "lat": 51.07457458471042,
    "level": "address",
@@ -14197,6 +14257,11 @@
    "level": "address",
    "lon": 3.6411755044037992
   },
+  "stationsstraat 12||aalst": {
+   "lat": 50.94182881873567,
+   "level": "address",
+   "lon": 4.037441167785019
+  },
   "stationsstraat 132|9810|nazareth": {
    "lat": 50.9599821875262,
    "level": "address",
@@ -14919,6 +14984,11 @@
    "level": "address",
    "lon": 3.219693082004535
   },
+  "torrestraat 2a|9870|zulte": {
+   "lat": 50.960893591892706,
+   "level": "address",
+   "lon": 3.501891062230424
+  },
   "tramstraat 17|8530|harelbeke": {
    "lat": 50.85099927351246,
    "level": "address",
@@ -14953,6 +15023,11 @@
    "lat": 51.080101665615295,
    "level": "address",
    "lon": 3.672463197371864
+  },
+  "trekweg 54|9030|mariakerke": {
+   "lat": 51.0802259352339,
+   "level": "address",
+   "lon": 3.672210752909241
   },
   "trieststraat 183|9960|assenede": {
    "lat": 51.209724622829604,
@@ -15608,6 +15683,11 @@
    "lat": 50.82430987095439,
    "level": "address",
    "lon": 3.2910521254337612
+  },
+  "vlierstraat 11|9900|eeklo": {
+   "lat": 51.19178207338395,
+   "level": "address",
+   "lon": 3.5569820593676393
   },
   "vlinderstraat 30|9050|gent ledeberg": {
    "lat": 51.033519995719956,

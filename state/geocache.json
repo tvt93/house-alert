@@ -2297,6 +2297,11 @@
   "christiaan polderweg 22|4341|tc-arnemuiden": {
    "level": "none"
   },
+  "christinastraat 3|8400|oostende": {
+   "lat": 51.2332635578318,
+   "level": "address",
+   "lon": 2.9142112476814623
+  },
   "churchilllaan 131|8790|waregem": {
    "lat": 50.89078157708287,
    "level": "address",
@@ -5170,6 +5175,11 @@
    "level": "address",
    "lon": 3.705208702800509
   },
+  "heilig hartlaan 14|9300|aalst": {
+   "lat": 50.94913517713318,
+   "level": "address",
+   "lon": 4.043310259009206
+  },
   "heilig hartlaan 49|9300|aalst": {
    "lat": 50.94932566444907,
    "level": "address",
@@ -5316,6 +5326,11 @@
    "lat": 51.33754721004328,
    "level": "address",
    "lon": 3.2459939441954444
+  },
+  "hendrik consciencestraat 2|8530|harelbeke": {
+   "lat": 50.85074593509396,
+   "level": "address",
+   "lon": 3.305819911392436
   },
   "hendrik consciencestraat 5|8500|kortrijk": {
    "lat": 50.82636316262456,
@@ -8521,6 +8536,11 @@
    "level": "address",
    "lon": 4.1391239021312085
   },
+  "ledebeekstraat 4||destelbergen": {
+   "lat": 51.054745289212356,
+   "level": "address",
+   "lon": 3.7733822686857272
+  },
   "ledeberg 9050|9050|ledeberg": {
    "lat": 51.0333548,
    "lon": 3.7417576
@@ -9316,6 +9336,11 @@
    "lat": 50.9863943126636,
    "level": "address",
    "lon": 3.5245826362814174
+  },
+  "markt 15|9900|eeklo": {
+   "lat": 51.18375599415717,
+   "level": "address",
+   "lon": 3.566909779097246
   },
   "markt 15|9960|assenede": {
    "lat": 51.22787144200294,
@@ -12914,6 +12939,11 @@
    "level": "address",
    "lon": 3.5626292432622773
   },
+  "rozendreef 138|9300|aalst": {
+   "lat": 50.94928919836227,
+   "level": "address",
+   "lon": 4.060845178594464
+  },
   "rozenlaan 27|2630|aartselaar": {
    "lat": 51.14046393065509,
    "level": "address",
@@ -14635,6 +14665,12 @@
    "level": "address",
    "lon": 3.5592059473581705
   },
+  "stoofstraat 22a|9900|eeklo": {
+   "level": "none"
+  },
+  "stoofstraat 22b|9900|eeklo": {
+   "level": "none"
+  },
   "stormestraat 48|8790|waregem": {
    "lat": 50.886358029554486,
    "level": "address",
@@ -14670,6 +14706,86 @@
    "lat": 51.067062915897665,
    "level": "address",
    "lon": 3.748294510251459
+  },
+  "stroopoort 10|9900|eeklo": {
+   "lat": 51.18315148686095,
+   "level": "address",
+   "lon": 3.566393824063492
+  },
+  "stroopoort 11|9900|eeklo": {
+   "lat": 51.18313584058661,
+   "level": "address",
+   "lon": 3.566379790322697
+  },
+  "stroopoort 12|9900|eeklo": {
+   "lat": 51.183089535765156,
+   "level": "address",
+   "lon": 3.5663383933900636
+  },
+  "stroopoort 13|9900|eeklo": {
+   "lat": 51.183073889483886,
+   "level": "address",
+   "lon": 3.5663243596864826
+  },
+  "stroopoort 17|9900|eeklo": {
+   "lat": 51.182930168442624,
+   "level": "address",
+   "lon": 3.566061518104833
+  },
+  "stroopoort 19|9900|eeklo": {
+   "lat": 51.18280762186831,
+   "level": "address",
+   "lon": 3.5659517792005815
+  },
+  "stroopoort 1|9900|eeklo": {
+   "lat": 51.18375419879025,
+   "level": "address",
+   "lon": 3.566684828129714
+  },
+  "stroopoort 20|9900|eeklo": {
+   "lat": 51.1837868383913,
+   "level": "street",
+   "lon": 3.5666332068538322
+  },
+  "stroopoort 2|9900|eeklo": {
+   "lat": 51.18364897200087,
+   "level": "address",
+   "lon": 3.566663464853412
+  },
+  "stroopoort 3|9900|eeklo": {
+   "lat": 51.18346205514046,
+   "level": "address",
+   "lon": 3.5665390954128235
+  },
+  "stroopoort 4|9900|eeklo": {
+   "lat": 51.18344640888523,
+   "level": "address",
+   "lon": 3.566525061529925
+  },
+  "stroopoort 5|9900|eeklo": {
+   "lat": 51.18341049756157,
+   "level": "address",
+   "lon": 3.566491924188538
+  },
+  "stroopoort 6|9900|eeklo": {
+   "lat": 51.183374508962835,
+   "level": "address",
+   "lon": 3.56646064756402
+  },
+  "stroopoort 7|9900|eeklo": {
+   "lat": 51.18334023292601,
+   "level": "address",
+   "lon": 3.5664300566979863
+  },
+  "stroopoort 8|9900|eeklo": {
+   "lat": 51.18329772540325,
+   "level": "address",
+   "lon": 3.5663918838929187
+  },
+  "stroopoort 9|9900|eeklo": {
+   "lat": 51.18318033711948,
+   "level": "address",
+   "lon": 3.5664196451212105
   },
   "stropstraat 18|9000|gent": {
    "lat": 51.036281054244,
@@ -14883,6 +14999,11 @@
   "tieltstraat 210|8760|meulebeke": {
    "lat": 50.9758382,
    "lon": 3.3097253
+  },
+  "tientjesstraat 60|8501|bissegem": {
+   "lat": 50.82965633689267,
+   "level": "address",
+   "lon": 3.222719369359584
   },
   "tijdokstraat 5|8380|zeebrugge": {
    "lat": 51.32975454198938,
@@ -16572,6 +16693,11 @@
    "level": "address",
    "lon": 4.145139051778646
   },
+  "zandestraat 8|8680|koekelare": {
+   "lat": 51.10268390136396,
+   "level": "address",
+   "lon": 2.9394728392114318
+  },
   "zandrede 59|9300|aalst": {
    "level": "none"
   },
@@ -16797,6 +16923,11 @@
    "lat": 51.182188590971165,
    "level": "address",
    "lon": 3.5634864146918424
+  },
+  "zuidmoerstraat 6|9900|eeklo": {
+   "lat": 51.18012302695276,
+   "level": "address",
+   "lon": 3.5748956612984712
   },
   "zuidstraat 24a|8530|harelbeke": {
    "lat": 50.856767545049244,

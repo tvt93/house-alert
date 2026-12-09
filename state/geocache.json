@@ -1066,6 +1066,11 @@
    "level": "address",
    "lon": 4.05055535390778
   },
+  "bergenkruislaan 10|9070|destelbergen": {
+   "lat": 51.0647601303321,
+   "level": "address",
+   "lon": 3.796684946177031
+  },
   "berglaan 26a|8670|koksijde": {
    "lat": 51.099794919530076,
    "level": "address",
@@ -1656,6 +1661,11 @@
    "lat": 51.182064306502056,
    "level": "address",
    "lon": 3.3040674973895494
+  },
+  "bruggestraat 255|8770|ingelmunster": {
+   "lat": 50.934059566642496,
+   "level": "street",
+   "lon": 3.250812545757545
   },
   "bruggestraat 288|8930|menen": {
    "lat": 50.80408190634146,
@@ -3121,6 +3131,11 @@
    "level": "address",
    "lon": 3.606531960792016
   },
+  "drapstraat 90||hamme": {
+   "lat": 51.099121850658555,
+   "level": "address",
+   "lon": 4.143527641946688
+  },
   "draversstraat 10|9040|sint-amandsberg": {
    "lat": 51.06838981966535,
    "level": "address",
@@ -3804,6 +3819,11 @@
    "level": "address",
    "lon": 3.695775573283133
   },
+  "foreestelaan 40|9000|gent": {
+   "lat": 51.03031172248074,
+   "level": "address",
+   "lon": 3.734341139008497
+  },
   "forelstraat 50|9000|gent": {
    "lat": 51.0479173588111,
    "level": "address",
@@ -4081,6 +4101,11 @@
    "lat": 51.05030416629385,
    "level": "address",
    "lon": 3.717854941122532
+  },
+  "geerdegemstraat 128b|2800|mechelen": {
+   "lat": 50.99672370058219,
+   "level": "address",
+   "lon": 4.4785847092268165
   },
   "geetschuren 23|9840|nazareth-de pinte": {
    "lat": 50.999971614763425,
@@ -8847,6 +8872,11 @@
    "level": "address",
    "lon": 3.687821447119786
   },
+  "lijsterstraat 11|9000|gent": {
+   "lat": 51.06681301123415,
+   "level": "address",
+   "lon": 3.6972406638826296
+  },
   "lily boeykensstraat 3|9000|gent": {
    "lat": 51.05435636864655,
    "level": "address",
@@ -9164,6 +9194,11 @@
   "maerestraat 4 bus 61|8301|knokke-heist": {
    "lat": 51.3402241,
    "lon": 3.2325407
+  },
+  "magdalenastraat 1|9240|zele": {
+   "lat": 51.06453676479773,
+   "level": "address",
+   "lon": 4.027603723494135
   },
   "mageleinstraat 21|9000|gent": {
    "lat": 51.052923464417816,
@@ -10527,6 +10562,11 @@
    "level": "address",
    "lon": 3.6251903296867836
   },
+  "ninoofsesteenweg 873|1703|schepdaal": {
+   "lat": 50.83878102167989,
+   "level": "address",
+   "lon": 4.200981859303172
+  },
   "ninovesteenweg 169||erembodegem": {
    "lat": 50.9167141,
    "level": "address",
@@ -11126,6 +11166,16 @@
    "level": "address",
    "lon": 3.345521769482796
   },
+  "otegemstraat 19|8570|vichte": {
+   "lat": 50.831661551978854,
+   "level": "address",
+   "lon": 3.4067329902194885
+  },
+  "otegemstraat 37|8570|vichte": {
+   "lat": 50.831325365197664,
+   "level": "address",
+   "lon": 3.4070900758672993
+  },
   "otegemstraat 455|8550|zwevegem": {
    "lat": 50.814942905484834,
    "level": "address",
@@ -11533,6 +11583,11 @@
    "lat": 50.916567100419044,
    "level": "address",
    "lon": 3.216173386310284
+  },
+  "parelhoenstraat|9820|merelbeke-melle": {
+   "lat": 50.9642119,
+   "level": "street",
+   "lon": 3.7108455
   },
   "paridaanstraat 35|8550|zwevegem": {
    "lat": 50.803130150274306,
@@ -12016,6 +12071,9 @@
    "lat": 50.8331147993138,
    "level": "address",
    "lon": 3.306597000582033
+  },
+  "politieke gevangenenstraat 8|9600|ronse": {
+   "level": "none"
   },
   "pont-noord 14|9840|nazareth-de": {
    "lat": 50.9806305,
@@ -12987,6 +13045,9 @@
    "lat": 49.60381941027183,
    "level": "address",
    "lon": 5.47149484160513
+  },
+  "rue d'evregnies|7730|saint-léger": {
+   "level": "none"
   },
   "rue de condé 2|7640|antoing": {
    "lat": 50.5659832,
@@ -15277,6 +15338,11 @@
    "level": "address",
    "lon": 3.8314695337643982
   },
+  "twijnderstraat 3|9300|aalst": {
+   "lat": 50.949444634844724,
+   "level": "address",
+   "lon": 4.031314298836775
+  },
   "uilenstraat 211|9100|sint-niklaas": {
    "lat": 51.17880053084725,
    "level": "address",
@@ -15344,6 +15410,11 @@
    "lat": 51.205876545789856,
    "level": "address",
    "lon": 4.467986197519608
+  },
+  "van goethemstraat 72|9820|merelbeke-melle": {
+   "lat": 51.018668360346624,
+   "level": "address",
+   "lon": 3.7594013045124397
   },
   "van iseghemlaan 49|8400|oostende": {
    "lat": 51.23333103725286,

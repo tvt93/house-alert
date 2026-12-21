@@ -73,6 +73,11 @@
    "level": "address",
    "lon": 3.7322083144061264
   },
+  "abraham hansstraat 4|8650|houthulst": {
+   "lat": 50.98480860145898,
+   "level": "address",
+   "lon": 2.9589523835453666
+  },
   "abraham voortmanstraat 4|9000|gent": {
    "lat": 51.06536647278639,
    "level": "address",
@@ -4108,6 +4113,11 @@
    "level": "address",
    "lon": 2.7218199794531994
   },
+  "françois benardstraat 108|9000|gent": {
+   "lat": 51.04226194142649,
+   "level": "address",
+   "lon": 3.7332894361440028
+  },
   "fraterstraat 73/104|9820|merelbeke-melle": {
    "lat": 51.00838275397015,
    "level": "street",
@@ -6165,6 +6175,9 @@
    "lat": 51.1138425945722,
    "level": "address",
    "lon": 3.7080981670952213
+  },
+  "hubert frere-orbanlaan 389|9000|gent": {
+   "level": "none"
   },
   "hubert frère orbanlaan 144|9000|gent": {
    "lat": 51.0447318,
@@ -10130,6 +10143,11 @@
    "level": "address",
    "lon": 3.6343522779901165
   },
+  "moerkerkse steenweg 166|8000|brugge": {
+   "lat": 51.2144332,
+   "level": "address",
+   "lon": 3.2484255
+  },
   "moerkerkse steenweg 166|8310|sint-kruis": {
    "lat": 51.214254121706325,
    "level": "address",
@@ -10525,6 +10543,11 @@
   },
   "nazarethsesteenweg 113|9750|huise": {
    "level": "none"
+  },
+  "nazarethsesteenweg 15|9800|deinze": {
+   "lat": 50.98188896265054,
+   "level": "address",
+   "lon": 3.5657571668294636
   },
   "nazarethsestraat 8|9770|kruisem": {
    "lat": 50.93918875001074,
@@ -14417,6 +14440,11 @@
    "level": "address",
    "lon": 3.7150627330568695
   },
+  "smishoekstraat 35|9170|meerdonk": {
+   "lat": 51.25750204952046,
+   "level": "address",
+   "lon": 4.154119352504336
+  },
   "smissestraat 10|8650|klerken": {
    "lat": 50.996582756045136,
    "level": "address",
@@ -17306,6 +17334,11 @@
    "lat": 51.32832946154181,
    "level": "address",
    "lon": 3.176971622841934
+  },
+  "zeedijk 487|8670|koksijde": {
+   "lat": 51.133808388114744,
+   "level": "address",
+   "lon": 2.6753043547730058
   },
   "zeedijk 96|8370|blankenberge": {
    "lat": 51.31527507846051,

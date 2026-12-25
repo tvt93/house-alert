@@ -4198,6 +4198,11 @@
    "level": "address",
    "lon": 3.7106327109459367
   },
+  "ganzendries 8|9000|gent": {
+   "lat": 51.03157605986067,
+   "level": "address",
+   "lon": 3.7130009907466994
+  },
   "ganzeplas 49|9880|aalter": {
    "lat": 51.068779572419864,
    "level": "address",
@@ -5547,6 +5552,11 @@
    "lat": 51.319048884322505,
    "level": "address",
    "lon": 3.245149164973709
+  },
+  "heiveldstraat 74|9040|sint-amandsberg": {
+   "lat": 51.06272009072771,
+   "level": "address",
+   "lon": 3.7547109732256345
   },
   "hekelgemstraat 35|9300|aalst": {
    "lat": 50.9227775,
@@ -11429,6 +11439,21 @@
   },
   "opstalstraat 75|8790|waregem": {
    "level": "none"
+  },
+  "oreganostraat 24|8520|kuurne": {
+   "lat": 50.860963557440634,
+   "level": "address",
+   "lon": 3.289055736914922
+  },
+  "oreganostraat 25|8520|kuurne": {
+   "lat": 50.86098858040505,
+   "level": "address",
+   "lon": 3.2891469276227845
+  },
+  "oreganostraat 27|8520|kuurne": {
+   "lat": 50.86107616228637,
+   "level": "address",
+   "lon": 3.289471209682086
   },
   "orihuela 1|03319|orihuela": {
    "level": "none"

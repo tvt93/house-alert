@@ -327,6 +327,31 @@
    "id": "33c72aea4a7976fd"
   },
   {
+   "url": "https://www.immostad.com/nl/aanbod/4537052-17642-open-huis-zaterdag-901-van-15u-tot-16u-stijlvol-gerenoveerde-woning-keuken-badkamer-3-slaapkamers-zuidgericht-terras-en-dubbele-garage-in-ardooie-ref17642",
+   "source": "Immostad",
+   "title": "OPEN HUIS ZATERDAG 9/01 van 15u tot 16u. Stijlvol gerenoveerde woning, keuken, badkamer, 3 slaapkamers, zuidgericht terras en dubbele garage in Ardooie (Ref.17642)",
+   "city": "Ardooie",
+   "postal_code": "8850",
+   "street": "Fabriekstraat 15",
+   "price": 326500,
+   "property_type": "house",
+   "bedrooms": 3,
+   "living_area_m2": 264,
+   "plot_area_m2": 264,
+   "epc_kwh": 147,
+   "image_url": "https://www.immostad.com/img/property/07cb30d7cda0e005390c183cb66363363530c2489713eddb5b74f28f32ad98c0.jpg?q=80&fm=jpg&s=ae1e3431006d341eef87b22007c7ec22",
+   "description": "",
+   "matched_keywords": [],
+   "first_seen": "2026-12-30",
+   "lat": 50.9882170035212,
+   "lon": 3.2008569234394026,
+   "geo": "address",
+   "status": "available",
+   "checked": "2026-12-30",
+   "mailed": false,
+   "id": "1c0c420546e4f6c1"
+  },
+  {
    "url": "https://www.dewaele.com/nl/te-koop/8000-brugge/bedrijfsvastgoed/karaktervolle-loods-met-mogelijkheden-op-een-toplocatie-t8000-q2633-275096",
    "source": "Dewaele",
    "title": "Magazijn te koop in Brugge",
@@ -350,6 +375,31 @@
    "checked": "2026-12-30",
    "mailed": true,
    "id": "13f79247ad332c6b"
+  },
+  {
+   "url": "https://www.immobeguin.be/te-koop/9600-ronse/woningen/instapklare-woning-met-4-slpk-garageatelier-and-tuinepc-b-64483",
+   "source": "Immo Beguin",
+   "title": "Instapklare woning met 4 slpk, garage/atelier & tuin!EPC B!",
+   "city": "Ronse",
+   "postal_code": "9600",
+   "street": "Rode Broeckstraat 92",
+   "price": 405000,
+   "property_type": "house",
+   "bedrooms": 4,
+   "living_area_m2": 211,
+   "plot_area_m2": 211,
+   "epc_kwh": 115,
+   "image_url": "https://cdn.omnicasapictures.com/data.public/2043-20260609174123/0/761/E3639250679205082874_64483AXL.jpg?639253216215030000",
+   "description": "Ontdek deze instapklare halfopen bebouwing met 4 slaapkamers, 2 badkamers, een ruime garage/atelier en aangename tuin!  Op een rustige locatie, op…",
+   "matched_keywords": [],
+   "first_seen": "2026-12-30",
+   "lat": 50.73798083203763,
+   "lon": 3.605364056007626,
+   "geo": "address",
+   "status": "available",
+   "checked": "2026-12-30",
+   "mailed": false,
+   "id": "0c96d7ba32e934c4"
   },
   {
    "url": "https://www.immo-zone.be/te-koop/denderleeuw/te-renoveren-woning-met-handelsruimte-en-ruime-tuin-in-denderleeuw/97563",
@@ -7089,7 +7139,7 @@
    "lon": 3.415381,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "60aa8f7f1204261a"
   },
@@ -9789,7 +9839,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "fc6545b14e4da013"
   },
@@ -9814,7 +9864,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "fbb050f7c40332d1"
   },
@@ -9839,7 +9889,7 @@
    "lon": 3.703451,
    "geo": "address",
    "status": "option",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f4e1e8832d515fcc"
   },
@@ -9864,7 +9914,7 @@
    "lon": 3.3282756,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f47b88327da9f378"
   },
@@ -9889,7 +9939,7 @@
    "lon": 3.7130686381550655,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f20de18865990298"
   },
@@ -9914,7 +9964,7 @@
    "lon": 3.4232293,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ebf7bcd420dd2139"
   },
@@ -9939,7 +9989,7 @@
    "lon": 3.713069,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "eb524739c37dc3f1"
   },
@@ -9964,7 +10014,7 @@
    "lon": 3.12925,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ea61416935607e17"
   },
@@ -9989,7 +10039,7 @@
    "lon": 3.0173169,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e96cb2c9638bbab7"
   },
@@ -10014,7 +10064,7 @@
    "lon": 3.78155,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e4c859363865ea61"
   },
@@ -10039,7 +10089,7 @@
    "lon": 3.1414178867547133,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e46354d8c0fcbe09"
   },
@@ -10064,7 +10114,7 @@
    "lon": 3.1811807315216774,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e2c6418f1cc3fa8d"
   },
@@ -10089,7 +10139,7 @@
    "lon": 3.7025,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e1b63225b701f1af"
   },
@@ -10114,7 +10164,7 @@
    "lon": 3.123345,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e11e7605c9c97ea2"
   },
@@ -10138,8 +10188,8 @@
    "lat": 51.054380789649386,
    "lon": 3.6908383881701083,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "option",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "dfb40dc1cfc35210"
   },
@@ -10164,7 +10214,7 @@
    "lon": 3.123345,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "de11d087bdb9f952"
   },
@@ -10189,7 +10239,7 @@
    "lon": 5.35384731852686,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "dc0b1ec4d4256516"
   },
@@ -10214,7 +10264,7 @@
    "lon": 3.141460431571545,
    "geo": "address",
    "status": "option",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "dac66220ed8cc413"
   },
@@ -10238,8 +10288,8 @@
    "lat": 50.8127,
    "lon": 3.3385,
    "geo": "postcode",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d5f76d9c3c6f2342"
   },
@@ -10289,7 +10339,7 @@
    "lon": 3.2173446680592104,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d40010ef9c7aa116"
   },
@@ -10314,7 +10364,7 @@
    "lon": 3.123345,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d3ad6daeea23c78f"
   },
@@ -10339,7 +10389,7 @@
    "lon": 4.540174191387205,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d34abd4a65825bec"
   },
@@ -10363,8 +10413,8 @@
    "lat": 50.86467194115052,
    "lon": 3.273114227225772,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "option",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d13e70841cc3d25f"
   },
@@ -10389,7 +10439,7 @@
    "lon": 3.733045,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d075da97ee86c189"
   },
@@ -10414,7 +10464,7 @@
    "lon": 4.020651276760877,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "cfc6b3f4b8ebf43e"
   },
@@ -10439,7 +10489,7 @@
    "lon": 3.713069,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "cf1361da46fb5aa2"
   },
@@ -10464,7 +10514,7 @@
    "lon": 3.6013648648061483,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "c594e8e2d8b9da2a"
   },
@@ -10514,7 +10564,7 @@
    "lon": 3.2694482,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "be9e0099a62ec353"
   },
@@ -10539,7 +10589,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "bcccb8ae14505bc2"
   },
@@ -10564,7 +10614,7 @@
    "lon": 3.70982165683199,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "baae8d5e9ee3328f"
   },
@@ -10589,7 +10639,7 @@
    "lon": 3.41607,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b8a0e90f4a2bef03"
   },
@@ -10614,7 +10664,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b6691e868f6d6fa3"
   },
@@ -10639,7 +10689,7 @@
    "lon": 3.652299546726077,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b4fa359860b4cd74"
   },
@@ -10664,7 +10714,7 @@
    "lon": 3.2982183,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b306080947f488ce"
   },
@@ -10689,7 +10739,7 @@
    "lon": 3.119809,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "af6bfbcc4e50ce68"
   },
@@ -10714,7 +10764,7 @@
    "lon": 3.7595702794870327,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a86c4876e2f094eb"
   },
@@ -10739,7 +10789,7 @@
    "lon": 3.2149448010336155,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a85bb99a7fba9a81"
   },
@@ -10764,7 +10814,7 @@
    "lon": 3.77602,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a772956734feb87c"
   },
@@ -10814,7 +10864,7 @@
    "lon": 3.123345,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a053d554f022509b"
   },
@@ -10838,8 +10888,8 @@
    "lat": 50.850634667318005,
    "lon": 2.8887084005236843,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "9c9af90c1019cdbf"
   },
@@ -10864,7 +10914,7 @@
    "lon": 3.2172876762412175,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "9be49d67aa4c89f3"
   },
@@ -10889,7 +10939,7 @@
    "lon": 3.123345,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "93d1e319221c1ac0"
   },
@@ -10914,7 +10964,7 @@
    "lon": 3.708888,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "90a491e4a053d7d9"
   },
@@ -10939,7 +10989,7 @@
    "lon": 3.652299546726077,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "8e25b8de936fe21f"
   },
@@ -10964,7 +11014,7 @@
    "lon": 3.3311687865769026,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "8dad4396df7b496e"
   },
@@ -10989,7 +11039,7 @@
    "lon": 3.834401,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "8bbd84327342480c"
   },
@@ -11014,7 +11064,7 @@
    "lon": 3.12367,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "8a5a7755eb5a4fc5"
   },
@@ -11039,7 +11089,7 @@
    "lon": 3.122548,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "89ff4b4fc11bb48c"
   },
@@ -11064,7 +11114,7 @@
    "lon": 3.530061,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "86e5afb96c5b45f7"
   },
@@ -11089,7 +11139,7 @@
    "lon": 3.30306,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "837d945ad8159a25"
   },
@@ -11114,7 +11164,7 @@
    "lon": 3.652299546726077,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "7f6aa7a8b714d5cd"
   },
@@ -11139,7 +11189,7 @@
    "lon": 3.73879,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "76ccfdbb543bbe77"
   },
@@ -11164,7 +11214,7 @@
    "lon": 3.652299546726077,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "753be47eadbc9b78"
   },
@@ -11189,7 +11239,7 @@
    "lon": 3.123345,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "7438c847c56820ff"
   },
@@ -11214,7 +11264,7 @@
    "lon": 3.2475,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "703e94f14bb5b2f5"
   },
@@ -11239,7 +11289,7 @@
    "lon": 3.27911,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "6e1cf7204e4706c3"
   },
@@ -11264,7 +11314,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "6b80c1f4811a5132"
   },
@@ -11289,7 +11339,7 @@
    "lon": 3.530061,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "69c43c7f88bff765"
   },
@@ -11339,7 +11389,7 @@
    "lon": 3.3385,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "6373aa48d9217788"
   },
@@ -11364,7 +11414,7 @@
    "lon": 3.5361204366406778,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "60c499810f736570"
   },
@@ -11388,8 +11438,8 @@
    "lat": 51.14067,
    "lon": 3.73448,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "sold",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "60bf25ef52a48256"
   },
@@ -11414,7 +11464,7 @@
    "lon": 3.3596002,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "5dfe9974a0790117"
   },
@@ -11439,7 +11489,7 @@
    "lon": 3.652299546726077,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "5c588b8415654363"
   },
@@ -11464,7 +11514,7 @@
    "lon": 3.3549871,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "5c156af861333c4c"
   },
@@ -11489,7 +11539,7 @@
    "lon": 3.25037411271871,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "5ab9a6c093f8db92"
   },
@@ -11514,7 +11564,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "59bb151ad5c2f00c"
   },
@@ -11539,7 +11589,7 @@
    "lon": 2.9713415892957835,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "58e3a521a766ca3f"
   },
@@ -11564,7 +11614,7 @@
    "lon": 3.3689851,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "552a03c7742fab47"
   },
@@ -11589,7 +11639,7 @@
    "lon": 3.5650634320204735,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "535223ad6d8dc066"
   },
@@ -11614,7 +11664,7 @@
    "lon": 3.591512,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "52463eadbe3b0fb4"
   },
@@ -11639,7 +11689,7 @@
    "lon": 3.3518,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "4e2bdacb15f48c50"
   },
@@ -11664,7 +11714,7 @@
    "lon": 2.919068743866928,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "4959e1ecca63523f"
   },
@@ -11689,7 +11739,7 @@
    "lon": 3.69486,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "46aa3a929a36503f"
   },
@@ -11714,7 +11764,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "466eec3f76d21c9a"
   },
@@ -11739,7 +11789,7 @@
    "lon": 3.2172876762412175,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "43e5be541d9db0c3"
   },
@@ -11764,7 +11814,7 @@
    "lon": 3.30306,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "438cef2c22b40ecd"
   },
@@ -11789,7 +11839,7 @@
    "lon": 3.926431,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "423035e4f7e07b2a"
   },
@@ -11814,7 +11864,7 @@
    "lon": 3.530061,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "41074332c721004e"
   },
@@ -11839,7 +11889,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "3f506055a6b7e500"
   },
@@ -11864,7 +11914,7 @@
    "lon": 3.652299546726077,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "38d362619c36a5ef"
   },
@@ -11889,7 +11939,7 @@
    "lon": 3.2475,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "371bc68f5896085c"
   },
@@ -11913,8 +11963,8 @@
    "lat": 50.9207232786265,
    "lon": 3.1955383652397713,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "3589aff49f29d0c8"
   },
@@ -11940,8 +11990,8 @@
    "lat": 51.16641543471463,
    "lon": 3.3292285137836783,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "30f6dabb783ef183"
   },
@@ -11966,7 +12016,7 @@
    "lon": 3.12925,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "28636cbd2ab3713a"
   },
@@ -11991,7 +12041,7 @@
    "lon": 3.123345,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "27abf82040c24cf9"
   },
@@ -12041,7 +12091,7 @@
    "lon": 3.6897616054799434,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "220efccba5c52434"
   },
@@ -12066,7 +12116,7 @@
    "lon": 3.652299546726077,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "21be83714124f42a"
   },
@@ -12091,7 +12141,7 @@
    "lon": 3.1706848,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "20254b20407429ed"
   },
@@ -12116,7 +12166,7 @@
    "lon": 3.123345,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "1cea432db8d014a4"
   },
@@ -12141,7 +12191,7 @@
    "lon": 3.305338102010404,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "10f6d987f8cf6b3c"
   },
@@ -12166,7 +12216,7 @@
    "lon": 3.7167,
    "geo": "city",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "0a9a7a584bf225bb"
   },
@@ -12191,7 +12241,7 @@
    "lon": 3.530061,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "0a030f2da130dfa1"
   },
@@ -12216,7 +12266,7 @@
    "lon": 3.2475,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "083fc6363d6d199a"
   },
@@ -12241,7 +12291,7 @@
    "lon": 3.3385,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "035802566993c014"
   },
@@ -12266,7 +12316,7 @@
    "lon": 3.12383663306057,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "03545455fa594637"
   },
@@ -12291,7 +12341,7 @@
    "lon": 3.319479774931528,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "025aee0f9c4984b0"
   },
@@ -12315,8 +12365,8 @@
    "lat": null,
    "lon": null,
    "geo": "",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "021abb9c29ea7e2f"
   },
@@ -12341,7 +12391,7 @@
    "lon": 2.7525322,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "007866fb0890c3cf"
   },
@@ -16519,8 +16569,8 @@
    "lat": 50.92258,
    "lon": 3.34216,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "sold",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ffce1578bb3d24a8"
   },
@@ -16545,7 +16595,7 @@
    "lon": 3.6086809635162354,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "fd68db0afc5eba4f"
   },
@@ -16570,7 +16620,7 @@
    "lon": 2.9119438,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "eec8dcbde0bb52df"
   },
@@ -16595,7 +16645,7 @@
    "lon": 4.031314298836775,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "edc5b43b6cf646f4"
   },
@@ -16619,8 +16669,8 @@
    "lat": 50.99672370058219,
    "lon": 4.4785847092268165,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "option",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e7eff40ee87695ae"
   },
@@ -16645,7 +16695,7 @@
    "lon": 4.13588878607007,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e65e7252e4cff855"
   },
@@ -16670,7 +16720,7 @@
    "lon": 3.6005,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e3fd8c7b806eb755"
   },
@@ -16695,7 +16745,7 @@
    "lon": 3.12201,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e3994a50cd181a57"
   },
@@ -16720,7 +16770,7 @@
    "lon": 3.2152408876134677,
    "geo": "approx",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "de40b9219932f8e3"
   },
@@ -16745,7 +16795,7 @@
    "lon": 3.8329051751065153,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d77af914690ce8e5"
   },
@@ -16795,7 +16845,7 @@
    "lon": 3.531705,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d0bc58452acac834"
   },
@@ -16820,7 +16870,7 @@
    "lon": 3.123376,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "cd73a3172dea5006"
   },
@@ -16845,7 +16895,7 @@
    "lon": 3.2229269725939247,
    "geo": "approx",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ca60fb79d64ce709"
   },
@@ -16870,7 +16920,7 @@
    "lon": 3.6387992704518783,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b641707d083e81d4"
   },
@@ -16895,7 +16945,7 @@
    "lon": 2.7233744,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b1d483fa1b7ecf15"
   },
@@ -16920,7 +16970,7 @@
    "lon": 3.4949152,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "aab2c6a3246008f7"
   },
@@ -16970,7 +17020,7 @@
    "lon": 2.7298515,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a6b6614e46249d44"
   },
@@ -16995,7 +17045,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a044d5e73053e05f"
   },
@@ -17020,7 +17070,7 @@
    "lon": 3.796684946177031,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "9ac3dc3ba2c462e6"
   },
@@ -17045,7 +17095,7 @@
    "lon": 2.7398832053311204,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "96fb0e3142625f1c"
   },
@@ -17069,8 +17119,8 @@
    "lat": 50.91472632060451,
    "lon": 3.263043323884386,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "967ba7530f95b20e"
   },
@@ -17097,7 +17147,7 @@
    "lon": 3.1123,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "952392b19713c9a6"
   },
@@ -17122,7 +17172,7 @@
    "lon": 3.2212445403120094,
    "geo": "approx",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "950ae40c79415bb6"
   },
@@ -17147,7 +17197,7 @@
    "lon": 3.6867476,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "88f7885f7f6ad10f"
   },
@@ -17172,7 +17222,7 @@
    "lon": 3.263148051274104,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "8708628b8a45be4e"
   },
@@ -17221,8 +17271,8 @@
    "lat": 50.789719,
    "lon": 3.123703,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "7aae7fa8482d782e"
   },
@@ -17247,7 +17297,7 @@
    "lon": 3.2130855690605995,
    "geo": "approx",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "79a5b346ba25d326"
   },
@@ -17272,7 +17322,7 @@
    "lon": 3.2116414986722712,
    "geo": "approx",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "78eb5305813c708c"
   },
@@ -17297,7 +17347,7 @@
    "lon": 4.200981859303172,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "76aac414bca20518"
   },
@@ -17347,7 +17397,7 @@
    "lon": 3.2155466,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "6e98f69fbf0d8af6"
   },
@@ -17372,7 +17422,7 @@
    "lon": 2.891116,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "64e8dec10febb233"
   },
@@ -17397,7 +17447,7 @@
    "lon": 3.23577,
    "geo": "address",
    "status": "option",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "62336ce5272fdc5f"
   },
@@ -17422,7 +17472,7 @@
    "lon": 3.34047,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "5db83c8b2e236bbd"
   },
@@ -17447,7 +17497,7 @@
    "lon": 3.734341139008497,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "5cfb53b7f513eb2c"
   },
@@ -17472,7 +17522,7 @@
    "lon": 3.72475,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "575cd0aee7d1933f"
   },
@@ -17522,7 +17572,7 @@
    "lon": 3.6972406638826296,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "5525553140319777"
   },
@@ -17549,7 +17599,7 @@
    "lon": 3.97974,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "4a9ac3263b4b11e3"
   },
@@ -17576,7 +17626,7 @@
    "lon": 4.143527641946688,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "409c298d3848ae1b"
   },
@@ -17601,7 +17651,7 @@
    "lon": 3.4070900758672993,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "3f2c83b3b6c0e39b"
   },
@@ -17625,8 +17675,8 @@
    "lat": 50.817643,
    "lon": 3.215169,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "sold",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "3f1a5b704cedf39a"
   },
@@ -17651,7 +17701,7 @@
    "lon": 4.027603723494135,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "2fa656c953503e9b"
   },
@@ -17676,7 +17726,7 @@
    "lon": 3.2665,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "26e508686ee709c2"
   },
@@ -17701,7 +17751,7 @@
    "lon": 3.3079744,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "263885bd12043554"
   },
@@ -17726,7 +17776,7 @@
    "lon": 3.250812545757545,
    "geo": "street",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "2547f1ea0bdfdc29"
   },
@@ -17751,7 +17801,7 @@
    "lon": 3.220940478787682,
    "geo": "approx",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "1d78109cab9e5e1a"
   },
@@ -17776,7 +17826,7 @@
    "lon": 3.223497379669276,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "130cb429ab46d9a1"
   },
@@ -17800,8 +17850,8 @@
    "lat": 51.1752127,
    "lon": 3.2201089,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "sold",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "1248c0467d403655"
   },
@@ -17826,7 +17876,7 @@
    "lon": 3.7421790289057104,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "111e369b46e4ed0f"
   },
@@ -17876,7 +17926,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "08bc4df2037caca6"
   },
@@ -17901,7 +17951,7 @@
    "lon": 3.71089,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "08b8525dcb0a83c2"
   },
@@ -17926,7 +17976,7 @@
    "lon": 4.08067,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "0831a576fa79e9ac"
   },
@@ -17951,7 +18001,7 @@
    "lon": 3.71367,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "04a22d115532a131"
   },
@@ -17976,7 +18026,7 @@
    "lon": 3.6387992704518783,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "02466cdf006d0e57"
   },
@@ -18001,7 +18051,7 @@
    "lon": 3.27566,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ffa1066d1d03713c"
   },
@@ -18026,7 +18076,7 @@
    "lon": 2.9142112476814623,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ff14e1a4be6ade88"
   },
@@ -18050,8 +18100,8 @@
    "lat": 51.04992406417773,
    "lon": 3.7322083144061264,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "sold",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "fe81e7d30389d271"
   },
@@ -18076,7 +18126,7 @@
    "lon": 3.41726,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "fa5f68dee842d8ed"
   },
@@ -18101,7 +18151,7 @@
    "lon": 3.7310309766085603,
    "geo": "approx",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "fa236abfac3e65eb"
   },
@@ -18126,7 +18176,7 @@
    "lon": 3.5663383933900636,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "fa1a7cb0b88127bb"
   },
@@ -18150,8 +18200,8 @@
    "lat": 51.22577,
    "lon": 2.915908,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f9ec8ff4a3202808"
   },
@@ -18201,7 +18251,7 @@
    "lon": 3.2536373,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f490391429e33356"
   },
@@ -18226,7 +18276,7 @@
    "lon": 3.750941,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f45f4078841164ed"
   },
@@ -18251,7 +18301,7 @@
    "lon": 3.566525061529925,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f42192c0e29acb01"
   },
@@ -18276,7 +18326,7 @@
    "lon": 3.88524,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f3c826eb2e149c72"
   },
@@ -18301,7 +18351,7 @@
    "lon": 3.7280778,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f3c6c6d170213de9"
   },
@@ -18326,7 +18376,7 @@
    "lon": 3.566061518104833,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f0c5ee36eba38592"
   },
@@ -18351,7 +18401,7 @@
    "lon": 3.113210146298535,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f08bd902e8177233"
   },
@@ -18376,7 +18426,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "f036330643ed3dd2"
   },
@@ -18425,8 +18475,8 @@
    "lat": 51.22003,
    "lon": 3.74087,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "sold",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ed93f5930f06186e"
   },
@@ -18450,8 +18500,8 @@
    "lat": 51.1728,
    "lon": 3.78142,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "sold",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ebb3592455e7f1c7"
   },
@@ -18476,7 +18526,7 @@
    "lon": 3.2023087685915863,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "eadd31ba2e0f0616"
   },
@@ -18501,7 +18551,7 @@
    "lon": 3.566909779097246,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e8fb4f43c49c12b8"
   },
@@ -18526,7 +18576,7 @@
    "lon": 3.5659517792005815,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e8dc79eccadf1167"
   },
@@ -18551,7 +18601,7 @@
    "lon": 3.566061518104833,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e68a0372c82e378a"
   },
@@ -18576,7 +18626,7 @@
    "lon": 3.5659517792005815,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e6738f0bb18e1ab3"
   },
@@ -18601,7 +18651,7 @@
    "lon": 3.73672,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e59a56fb26f35fb3"
   },
@@ -18626,7 +18676,7 @@
    "lon": 3.7733822686857272,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e579306cb22c6054"
   },
@@ -18651,7 +18701,7 @@
    "lon": 3.2172876762412175,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e45e0ed8014ca8ff"
   },
@@ -18676,7 +18726,7 @@
    "lon": 3.566909779097246,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e38ee28144df1de2"
   },
@@ -18701,7 +18751,7 @@
    "lon": 3.566909779097246,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e3508beea3925696"
   },
@@ -18726,7 +18776,7 @@
    "lon": 3.5565,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "e1ca5697b80fb179"
   },
@@ -18751,7 +18801,7 @@
    "lon": 3.5663383933900636,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "dd9d1b9e8ae07ab2"
   },
@@ -18776,7 +18826,7 @@
    "lon": 3.5664196451212105,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "dcce745f2771fa00"
   },
@@ -18801,7 +18851,7 @@
    "lon": 3.56646064756402,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "dbd5c91c3bbb9663"
   },
@@ -18826,7 +18876,7 @@
    "lon": 3.2591622,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d4bdb6031e51926e"
   },
@@ -18851,7 +18901,7 @@
    "lon": 3.5565,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d408490588248143"
   },
@@ -18876,7 +18926,7 @@
    "lon": 3.71655,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d37aff0acb98635c"
   },
@@ -18901,7 +18951,7 @@
    "lon": 3.5663383933900636,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d28a44ef92a77d18"
   },
@@ -18926,7 +18976,7 @@
    "lon": 3.501489,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "d18019e3c224e31d"
   },
@@ -18950,8 +19000,8 @@
    "lat": 51.18375599415717,
    "lon": 3.566909779097246,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "cff6d815bf273dec"
   },
@@ -18976,7 +19026,7 @@
    "lon": 3.070320558174605,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "cf0d77dedaae359a"
   },
@@ -19001,7 +19051,7 @@
    "lon": 3.59066594316275,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "cc61d0e14d95b18a"
   },
@@ -19026,7 +19076,7 @@
    "lon": 3.5748956612984712,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "cbf610c43421c311"
   },
@@ -19051,7 +19101,7 @@
    "lon": 3.18692,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "cb21b8f03da4950e"
   },
@@ -19076,7 +19126,7 @@
    "lon": 4.118344196155958,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "c857a30a410f3c27"
   },
@@ -19101,7 +19151,7 @@
    "lon": 3.566525061529925,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "c5e2e13d3d2c5361"
   },
@@ -19151,7 +19201,7 @@
    "lon": 4.043310259009206,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "c2d32e8f3e3a2221"
   },
@@ -19176,7 +19226,7 @@
    "lon": 3.7301481124020834,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "c27b7816fbc2b10f"
   },
@@ -19226,7 +19276,7 @@
    "lon": 3.1183677675159935,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "bc9c7b373c73c9a4"
   },
@@ -19276,7 +19326,7 @@
    "lon": 4.060845178594464,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b8c3a83688397a13"
   },
@@ -19301,7 +19351,7 @@
    "lon": 3.2475,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b77a06d45ef87d58"
   },
@@ -19325,8 +19375,8 @@
    "lat": 51.2115008,
    "lon": 3.2236311,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "gone",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b4afd2948f28d62d"
   },
@@ -19351,7 +19401,7 @@
    "lon": 3.5664196451212105,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b428e3d6e3af3538"
   },
@@ -19376,7 +19426,7 @@
    "lon": 3.7566759,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "b41fccdaa53ac4e3"
   },
@@ -19401,7 +19451,7 @@
    "lon": 3.5664196451212105,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "ac470790987c187c"
   },
@@ -19426,7 +19476,7 @@
    "lon": 2.7315952,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "aab0a681b3eff10c"
   },
@@ -19451,7 +19501,7 @@
    "lon": 2.8377263,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "aa5c3ad0fa242172"
   },
@@ -19501,7 +19551,7 @@
    "lon": 3.4426265525426545,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a756dcb695b47d8f"
   },
@@ -19526,7 +19576,7 @@
    "lon": 3.2475,
    "geo": "postcode",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a56672f4b4b5d39f"
   },
@@ -19551,7 +19601,7 @@
    "lon": 3.566491924188538,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a444478c1e0d21da"
   },
@@ -19576,7 +19626,7 @@
    "lon": 3.305819911392436,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "a1adfdce9f32fbb4"
   },
@@ -19601,7 +19651,7 @@
    "lon": 3.222719369359584,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "9e34f757e067fede"
   },
@@ -19625,8 +19675,8 @@
    "lat": 50.92667359485181,
    "lon": 3.253047779375118,
    "geo": "address",
-   "status": "available",
-   "checked": "2026-12-21",
+   "status": "option",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "9d17d199106e0cae"
   },
@@ -19676,7 +19726,7 @@
    "lon": 2.9394728392114318,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "9c7f1a2924d11593"
   },
@@ -19701,7 +19751,7 @@
    "lon": 3.5659517792005815,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "96a1de5fee50644f"
   },
@@ -19726,7 +19776,7 @@
    "lon": 3.73741,
    "geo": "address",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "9582e9e854522c51"
   },
@@ -19751,7 +19801,7 @@
    "lon": null,
    "geo": "",
    "status": "available",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "mailed": true,
    "id": "940b959fbd3b4b0c"
   },
